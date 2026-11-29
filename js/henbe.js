@@ -13,6 +13,16 @@
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const nm = (o) => (o ? (mn() ? o.mn : o.en) : "");
   const ORD = ["", "1 дэх", "2 дахь", "3 дахь", "4 дэх", "5 дахь"];
+  // People who appear in the “Монголын нууц товчоо” picture book: Хэн бэ? id ->
+  // [chapter id, page (1-based), person key in js/nuuts-data.js]. The book opens on that
+  // page with the person's note showing.
+  const IN_BOOK = {
+    1: ["nuj", 1, "Тэмүжин"], 2: ["uelun", 3, "Өэлүн"], 3: ["borte", 4, "Бөртэ"], 12: ["boorchu", 2, "Боорчи"],
+    13: ["dongo", 5, "Мухулай"], 14: ["uelun", 4, "Хасар"], 15: ["borte", 5, "Жамуха"], 16: ["nuj", 1, "Есүхэй"],
+    17: ["borte", 1, "Тоорил хан"], 33: ["tug", 5, "Ц. Дамдинсүрэн"], 40: ["chono", 4, "Алун гуа"], 57: ["dongo", 5, "Борохул"],
+    58: ["dongo", 3, "Сорхон шар"], 76: ["boorchu", 1, "Бэлгүтэй"],
+  };
+  const bookLink = (id) => { const b = IN_BOOK[id]; return b ? `/culture/nuuts-tovchoo/#${b[0]}-${b[1]}~${encodeURIComponent(b[2])}` : ""; };
   const ORD_EN = ["", "1st", "2nd", "3rd", "4th", "5th"];
   // so “сухбаатар”, “Sukhbaatar” and “Д. Сүхбаатар” all find the same person
   const norm = (s) => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "")
@@ -84,6 +94,7 @@
           <h3 class="hb__name">${esc(nm(a))}</h3>
           <p class="hb__era">${esc(mn() ? a.era_mn : a.era_en)}</p>
           <p class="hb__info">${esc(mn() ? a.info_mn : a.info_en)}</p>
+          ${bookLink(a.id) ? `<a class="hb__book" href="${bookLink(a.id)}"><span>${L("Энэ хүний түүхийг “Монголын нууц товчоо” зурагт номоос уншаарай", "Read this person's story in the Secret History picture book")}</span><b>${L("Нууц товчоонд унших", "Read in the Secret History")} →</b></a>` : ""}
           <div class="hb__actions">
             <button class="btn btn--dark hb__story" type="button">${L("Story зураг", "Story image")}</button>
             <button class="btn btn--outline hb__share" type="button">${L("Текст хуулах", "Copy text")}</button>
