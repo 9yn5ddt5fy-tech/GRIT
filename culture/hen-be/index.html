@@ -87,6 +87,10 @@
   .hb__era{margin-top:4px;color:rgba(0,0,0,.55);font-size:14px}
   .hb__info{margin-top:12px;line-height:1.55;font-size:15px;color:rgba(0,0,0,.82)}
   .hb__actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .hb__book{display:flex;flex-direction:column;gap:4px;margin-top:16px;padding:14px 16px;border-radius:12px;background:#1a1712;color:#f4efe4;text-decoration:none;border:1px solid #1a1712;transition:transform .15s}
+  .hb__book:hover{transform:translateY(-2px)}
+  .hb__book span{font-size:13.5px;line-height:1.4;opacity:.75}
+  .hb__book b{font-size:15px;color:#f2b393}
   .hb__result .btn--dark{background:#000;color:var(--ink);border-color:#000}
   .hb__result .btn--outline{color:#000;border-color:rgba(0,0,0,.3)}
   .hb__next{margin-top:14px;font-size:13px;color:rgba(0,0,0,.55)}
@@ -157,7 +161,7 @@
 </div></div>
 
 <script src="/js/tu.js?v=13"></script>
-<script src="/js/henbe.js?v=4"></script>
+<script src="/js/henbe.js?v=5"></script>
 <script>
 (function () {
   const open = (id) => document.getElementById(id).classList.add('open');

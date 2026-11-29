@@ -60,8 +60,8 @@ window.NT_PEOPLE = {
   "Чимбай": { en: "Chimbai", mn: "Сорхон шарын хүү.", enx: "A son of Sorqan Shira." },
   "Чилавун": { en: "Chila'un", mn: "Сорхон шарын хүү. Хожим Чингис хааны “дөрвөн хүлэг” жанжны нэг болсон.", enx: "A son of Sorqan Shira, later one of Chinggis Khaan's “four steeds”, his greatest generals." },
   "Хадаан": { en: "Qada'an", mn: "Сорхон шарын охин.", enx: "Sorqan Shira's daughter." },
-  "Боорчу": { en: "Bo'orchu", mn: "Арулад овгийн Наху баяны хүү. Чингис хааны хамгийн анхны нөхөр, хожим нэрт жанжин.", enx: "Son of Naqu Bayan of the Arulad, Chinggis Khaan's very first companion and later a great general." },
-  "Наху баян": { en: "Naqu Bayan", mn: "Боорчугийн эцэг, олон адуутай баян хүн.", enx: "Bo'orchu's father, a rich man with many horses." },
+  "Боорчи": { en: "Bo'orchu", mn: "Арулад овгийн Наху баяны хүү. Чингис хааны хамгийн анхны нөхөр, хожим нэрт жанжин.", enx: "Son of Naqu Bayan of the Arulad, Chinggis Khaan's very first companion and later a great general." },
+  "Наху баян": { en: "Naqu Bayan", mn: "Боорчигийн эцэг, олон адуутай баян хүн.", enx: "Bo'orchu's father, a rich man with many horses." },
   "Цотан": { en: "Chotan", mn: "Бөртэгийн эх.", enx: "Börte's mother." },
   "Тоорил хан": { en: "To'oril Khan", mn: "Хэрэйд аймгийн хан, Есүхэйн анд. Хожим Ван хан хэмээн алдаршсан.", enx: "Khan of the Kereit and Yesügei's sworn brother, later known as Ong Khan." },
   "Жамуха": { en: "Jamuqa", mn: "Жадаран овгийн ноён, Тэмүжиний бага насны анд. Хожим түүний өрсөлдөгч болсон.", enx: "A chief of the Jadaran clan and Temüjin's childhood sworn brother, who later became his rival." },
@@ -219,8 +219,8 @@ window.NT_BOOK = [
       },
       {
         fact: true, img: "dongo-f",
-        mn: "Хүнд үед тусалсан хүмүүсээ Тэмүжин хэзээ ч мартсангүй. Сорхон шарын хүү Чилавун хожим Чингис хааны хамгийн итгэлтэй дөрвөн жанжны нэг болжээ. Тэднийг “дөрвөн хүлэг” гэдэг: [[Боорчу]], [[Мухулай]], [[Борохул]], Чилавун.",
-        en: "Temüjin never forgot the people who helped him in hard times. Sorqan Shira's son Chila'un later became one of Chinggis Khaan's four most trusted generals, known as the “four steeds”: [[Боорчу|Bo'orchu]], [[Мухулай|Muqali]], [[Борохул|Boroqul]] and Chila'un.",
+        mn: "Хүнд үед тусалсан хүмүүсээ Тэмүжин хэзээ ч мартсангүй. Сорхон шарын хүү Чилавун хожим Чингис хааны хамгийн итгэлтэй дөрвөн жанжны нэг болжээ. Тэднийг “дөрвөн хүлэг” гэдэг: [[Боорчи]], [[Мухулай]], [[Борохул]], Чилавун.",
+        en: "Temüjin never forgot the people who helped him in hard times. Sorqan Shira's son Chila'un later became one of Chinggis Khaan's four most trusted generals, known as the “four steeds”: [[Боорчи|Bo'orchu]], [[Мухулай|Muqali]], [[Борохул|Boroqul]] and Chila'un.",
       },
     ],
     check: {
@@ -232,7 +232,7 @@ window.NT_BOOK = [
   {
     id: "boorchu",
     title: { mn: "Найман шарга морь", en: "The Eight Light Bay Horses" },
-    sub: { mn: "Тэмүжин, Боорчу хоёрын нөхөрлөл", en: "The friendship of Temüjin and Bo'orchu" },
+    sub: { mn: "Тэмүжин, Боорчи хоёрын нөхөрлөл", en: "The friendship of Temüjin and Bo'orchu" },
     ref: "§90–93",
     pages: [
       {
@@ -242,27 +242,27 @@ window.NT_BOOK = [
       },
       {
         sec: { mn: "§90", en: "§90" },
-        mn: "Гурван хоног мөшгөсний эцэст Тэмүжин их адуун сүргийн дэргэд гүү сааж буй нэгэн залуутай таарав. Тэр бол [[Наху баян]]ы хүү Боорчу байлаа. Тэмүжин морьдоо асуухад Боорчу “Өнөө өглөө нар гарахаас өмнө найман шарга морь энүүгээр туугаад явсан” гэв.",
+        mn: "Гурван хоног мөшгөсний эцэст Тэмүжин их адуун сүргийн дэргэд гүү сааж буй нэгэн залуутай таарав. Тэр бол [[Наху баян]]ы хүү Боорчи байлаа. Тэмүжин морьдоо асуухад Боорчи “Өнөө өглөө нар гарахаас өмнө найман шарга морь энүүгээр туугаад явсан” гэв.",
         en: "After three days on the trail, Temüjin met a young man milking mares beside a great herd of horses. It was Bo'orchu, the son of [[Наху баян|Naqu Bayan]]. When Temüjin asked about his horses, Bo'orchu said, “This morning, before sunrise, someone drove eight light bay horses past here.”",
       },
       {
         sec: { mn: "§90–92", en: "§90–92" },
-        mn: "Боорчу “Эр хүний зовлон нэг. Би чамд нөхөр болъё” гээд сүүтэй хувингаа хээр орхиж, гэрийнхэндээ ч хэлэлгүй Тэмүжинд шинэ морь өгч, хамт мордов. Тэд хэд хоног явж хулгайчдын хүрээнд хүрч, найман морио эргүүлэн туужээ.",
+        mn: "Боорчи “Эр хүний зовлон нэг. Би чамд нөхөр болъё” гээд сүүтэй хувингаа хээр орхиж, гэрийнхэндээ ч хэлэлгүй Тэмүжинд шинэ морь өгч, хамт мордов. Тэд хэд хоног явж хулгайчдын хүрээнд хүрч, найман морио эргүүлэн туужээ.",
         en: "“Hardship is the same for every man,” said Bo'orchu. “I will be your companion.” He left his milk pails in the grass, gave Temüjin a fresh horse and rode off with him without even telling his family. After some days they reached the thieves' camp and drove the eight horses back.",
       },
       {
         sec: { mn: "§92–93", en: "§92–93" },
-        mn: "Тэмүжин олзоос хуваан өгье гэхэд Боорчу татгалзав: “Чамайг зовж явахад нь туслах гэж ирсэн юм. Олз хүсээгүй.” Хүүгээ алга болсонд уйлж байсан Наху баян учрыг сонсоод “Та хоёр залуу хойшид бие биеэ бүү орхиорой” гэж захижээ.",
+        mn: "Тэмүжин олзоос хуваан өгье гэхэд Боорчи татгалзав: “Чамайг зовж явахад нь туслах гэж ирсэн юм. Олз хүсээгүй.” Хүүгээ алга болсонд уйлж байсан Наху баян учрыг сонсоод “Та хоёр залуу хойшид бие биеэ бүү орхиорой” гэж захижээ.",
         en: "When Temüjin offered to share the horses with him, Bo'orchu refused: “I came because you were in trouble, not for a reward.” Naqu Bayan, who had been weeping because his son had disappeared, heard the whole story and told them, “From now on, you two young men must never abandon each other.”",
       },
       {
         fact: true, img: "boorchu-f",
-        mn: "Боорчу Чингис хааны хамгийн анхны нөхөр, хожим нэрт жанжин нь болжээ. Танихгүй залууд туслахаар шийдсэн тэр өдрөөс насан туршийн нөхөрлөл эхэлсэн юм. Нууц товчоо үнэнч нөхрийн ач тусыг олон удаа онцолдог.",
+        mn: "Боорчи Чингис хааны хамгийн анхны нөхөр, хожим нэрт жанжин нь болжээ. Танихгүй залууд туслахаар шийдсэн тэр өдрөөс насан туршийн нөхөрлөл эхэлсэн юм. Нууц товчоо үнэнч нөхрийн ач тусыг олон удаа онцолдог.",
         en: "Bo'orchu became Chinggis Khaan's very first companion and later one of his great generals. A lifelong friendship began on the day he decided to help a stranger. The Secret History often stresses how much a loyal friend is worth.",
       },
     ],
     check: {
-      q: { mn: "Боорчу Тэмүжинд туслаад юу хүссэн бэ?", en: "What did Bo'orchu ask for in return for his help?" },
+      q: { mn: "Боорчи Тэмүжинд туслаад юу хүссэн бэ?", en: "What did Bo'orchu ask for in return for his help?" },
       a: [{ mn: "Хагас морийг нь", en: "Half of the horses" }, { mn: "Ноён цол", en: "A noble title" }, { mn: "Юу ч хүсээгүй", en: "Nothing at all" }],
       ok: 2,
     },
@@ -323,7 +323,7 @@ window.NT_BOOK = [
       },
       {
         sec: { mn: "§202–206", en: "§202–206" },
-        mn: "Чингис хаан улсаа ерэн таван {{мянгат}}аар зохион байгуулав. Хүнд үед дэргэд нь байсан нөхдөө мартсангүй: Боорчу, Мухулай нарыг түмний ноён болгож, Сорхон шар зэрэг тусалсан хүмүүсээ шагнажээ.",
+        mn: "Чингис хаан улсаа ерэн таван {{мянгат}}аар зохион байгуулав. Хүнд үед дэргэд нь байсан нөхдөө мартсангүй: Боорчи, Мухулай нарыг түмний ноён болгож, Сорхон шар зэрэг тусалсан хүмүүсээ шагнажээ.",
         en: "Chinggis Khaan organised his state into ninety-five {{мянгат|thousands}}. He did not forget the companions who had stood by him in hard times: he made Bo'orchu and Muqali commanders of ten thousand, and rewarded those who had helped him, such as Sorqan Shira.",
       },
       {
