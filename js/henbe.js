@@ -17,9 +17,11 @@
   // [chapter id, page (1-based), person key in js/nuuts-data.js]. The book opens on that
   // page with the person's note showing.
   const IN_BOOK = {
-    1: ["nuj", 1, "Тэмүжин"], 2: ["uelun", 3, "Өэлүн"], 3: ["borte", 4, "Бөртэ"], 12: ["boorchu", 2, "Боорчи"],
-    13: ["dongo", 5, "Мухулай"], 14: ["uelun", 4, "Хасар"], 15: ["borte", 5, "Жамуха"], 16: ["nuj", 1, "Есүхэй"],
-    17: ["borte", 1, "Тоорил хан"], 33: ["tug", 5, "Ц. Дамдинсүрэн"], 40: ["chono", 4, "Алун гуа"], 57: ["dongo", 5, "Борохул"],
+    1: ["nuj", 1, "Тэмүжин"], 2: ["uelun", 3, "Өэлүн"], 3: ["borte", 4, "Бөртэ"], 4: ["ogedei", 1, "Өгөдэй хаан"],
+    10: ["naiman", 3, "Субээдэй"], 11: ["naiman", 3, "Зэв"], 12: ["boorchu", 2, "Боорчи"], 13: ["dongo", 5, "Мухулай"],
+    14: ["uelun", 4, "Хасар"], 15: ["anda", 1, "Жамуха"], 16: ["nuj", 1, "Есүхэй"], 17: ["vanhan", 1, "Тоорил хан"],
+    33: ["ogedei", 6, "Ц. Дамдинсүрэн"], 40: ["chono", 4, "Алун гуа"], 41: ["yesui", 4, "Тулуй"], 42: ["yesui", 2, "Зүчи"],
+    43: ["yesui", 2, "Цагаадай"], 55: ["keshig", 1, "Шигихутаг"], 56: ["naiman", 3, "Зэлмэ"], 57: ["vanhan", 4, "Борохул"],
     58: ["dongo", 3, "Сорхон шар"], 76: ["boorchu", 1, "Бэлгүтэй"],
   };
   const bookLink = (id) => { const b = IN_BOOK[id]; return b ? `/culture/nuuts-tovchoo/#${b[0]}-${b[1]}~${encodeURIComponent(b[2])}` : ""; };

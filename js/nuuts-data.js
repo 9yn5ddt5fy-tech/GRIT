@@ -32,6 +32,10 @@ window.NT_GLOSS = {
   "хуралдай": { en: "khuraldai", mn: "Ноёд, түшмэдийн их чуулган. Хаан өргөмжлөх зэрэг чухал хэргийг шийддэг байв.", enx: "A great assembly of nobles that decided important matters, such as choosing a khan." },
   "мянгат": { en: "thousand", mn: "Мянган цэрэг гаргадаг айл өрхийн нэгж. Түүнийг мянганы ноён удирдана.", enx: "A unit of households able to send a thousand soldiers, led by its own commander." },
   "өргөмжлөх": { en: "proclaim", mn: "Хүндэтгэн цол олгож, хаан ширээнд суулгах.", enx: "To give someone a title with honour and raise them to the throne." },
+  "хүрээ": { en: "küriyen", mn: "Олон айл гэр, тэргээ тойруулан цагираг хэлбэрээр буусан бууц. Цэргийн том нэгжийг ч ингэж нэрлэдэг байв.", enx: "A great ring of gers and carts where many families camped together; also a large unit of warriors." },
+  "дархан": { en: "darkhan", mn: "Хааны шагнал хүртэж, татвар, албанаас чөлөөлөгдсөн эрхэм хүн.", enx: "A person honoured by the khan and freed from taxes and duties." },
+  "хишигтэн": { en: "guard", mn: "Хааныг өдөр шөнөгүй хамгаалдаг шилдэг цэрэг.", enx: "The khan's elite guard, on duty day and night." },
+  "өртөө": { en: "post station", mn: "Элч нар морио сольж, амарч, хурдан явахад зориулсан буудал.", enx: "A station where messengers changed horses and rested so they could travel fast." },
   "сачил": { en: "libation", mn: "Тэнгэр, газар, уулсад сүү, айраг өргөн цацах ёс.", enx: "The custom of sprinkling milk or airag as an offering to the sky, the land and the mountains." },
 };
 
@@ -69,6 +73,27 @@ window.NT_PEOPLE = {
   "Мухулай": { en: "Muqali", mn: "Жалайр овгийн жанжин, “дөрвөн хүлэг”-ийн нэг.", enx: "A general of the Jalair clan, one of the “four steeds”." },
   "Борохул": { en: "Boroqul", mn: "Өэлүн эхийн өргөж авсан хүү, “дөрвөн хүлэг”-ийн нэг.", enx: "A boy adopted by Hö'elün, later one of the “four steeds”." },
   "Ц. Дамдинсүрэн": { en: "Ts. Damdinsüren", mn: "Монголын нэрт эрдэмтэн, зохиолч (1908–1986). Нууц товчоог өнөөгийн монгол хэлэнд хөрвүүлсэн.", enx: "A great Mongolian scholar and writer (1908–1986) who rendered the Secret History into modern Mongolian." },
+  "Хабул хаан": { en: "Khabul Khan", mn: "Хамаг Монгол улсын анхны хаан, Есүхэйн өвөө.", enx: "The first khan of the Khamag Mongol, Yesügei's grandfather." },
+  "Бартан баатар": { en: "Bartan Ba'atur", mn: "Хабул хааны хүү, Есүхэйн эцэг.", enx: "Son of Khabul Khan and father of Yesügei." },
+  "Сочигэл": { en: "Sochigel", mn: "Есүхэйн нөгөө гэргий, Бэгтэр, Бэлгүтэй хоёрын эх.", enx: "Yesügei's other wife, mother of Begter and Belgütei." },
+  "Хачиун": { en: "Qachi'un", mn: "Тэмүжиний дүү.", enx: "Temüjin's younger brother." },
+  "Тэмүлүн": { en: "Temülün", mn: "Тэмүжиний охин дүү, Өэлүн эхийн ганц охин.", enx: "Temüjin's younger sister, Hö'elün's only daughter." },
+  "Тайчар": { en: "Taichar", mn: "Жамухын дүү.", enx: "Jamuqa's younger brother." },
+  "Сэнгүм": { en: "Senggüm", mn: "Ван ханы хүү. Чингис хаанд атаархаж, түүнийг барих гэж хуйвалдсан.", enx: "Ong Khan's son, who grew jealous of Chinggis Khaan and plotted to seize him." },
+  "Бадай": { en: "Badai", mn: "Хуйвалдааныг Чингис хаанд мэдэгдсэн адуучин. Хожим дархан болсон.", enx: "A herder who warned Chinggis Khaan of the plot; later made a darkhan." },
+  "Хишлиг": { en: "Kishiliq", mn: "Бадайтай хамт Чингис хааныг аварсан адуучин. Хожим дархан болсон.", enx: "A herder who, with Badai, saved Chinggis Khaan; later made a darkhan." },
+  "Таян хан": { en: "Tayang Khan", mn: "Тал нутгийн баруун хэсгийн Найман улсын хан.", enx: "Khan of the Naiman in the west of the steppe." },
+  "Зэв": { en: "Jebe", mn: "Анх дайсны талд байсан ч Чингис хааны нэрт жанжин болсон харваач. Нэр нь “зэв” буюу сумны зэвээс гаралтай.", enx: "An archer who first fought against Chinggis Khaan and became one of his greatest generals. His name means “arrowhead”." },
+  "Зэлмэ": { en: "Jelme", mn: "Чингис хааны багаас нь дагасан үнэнч нөхөр, жанжин.", enx: "A loyal companion of Chinggis Khaan from his youth, later a general." },
+  "Субээдэй": { en: "Sübedei", mn: "Чингис хааны хамгийн нэрт жанждын нэг. Олон аян дайнд ялалт байгуулсан.", enx: "One of Chinggis Khaan's most famous generals, victorious in many campaigns." },
+  "Барлас Хубилай": { en: "Qubilai of the Barulas", mn: "Барлас овгийн жанжин, “дөрвөн нохой”-ны нэг. Хубилай хаантай андуурч болохгүй.", enx: "A general of the Barulas clan, one of the “four hounds”; not to be confused with Khubilai Khaan." },
+  "Шигихутаг": { en: "Shigi Khutugh", mn: "Өэлүн эхийн өргөж авсан татар хүү. Их Монгол Улсын анхны их шүүгч.", enx: "A Tatar boy adopted by Hö'elün; the first chief judge of the Great Mongol State." },
+  "Есүй хатан": { en: "Lady Yesüi", mn: "Чингис хааны хатдын нэг, татар гаралтай. Залгамжлагчийн асуудлыг анх хөндсөн.", enx: "One of Chinggis Khaan's wives, a Tatar; she first raised the question of his heir." },
+  "Зүчи": { en: "Jochi", mn: "Чингис хаан, Бөртэ хоёрын ууган хүү.", enx: "The eldest son of Chinggis Khaan and Börte." },
+  "Цагаадай": { en: "Chagatai", mn: "Чингис хааны хоёр дахь хүү. Хууль, журам сахиулдаг хатуу зантай байжээ.", enx: "Chinggis Khaan's second son, known for his strictness in keeping the law." },
+  "Өгөдэй хаан": { en: "Ögedei Khaan", mn: "Чингис хааны гурав дахь хүү, Их Монгол Улсын хоёр дахь хаан (1229–1241).", enx: "Chinggis Khaan's third son and the second khan of the Great Mongol State (1229–1241)." },
+  "Тулуй": { en: "Tolui", mn: "Чингис хааны отгон хүү. Мөнх хаан, Хубилай хаан нарын эцэг.", enx: "Chinggis Khaan's youngest son, father of Möngke Khaan and Khubilai Khaan." },
+  "Отчигин": { en: "Otchigin", mn: "Тэмүгэ отчигин. Чингис хааны отгон дүү, Өгөдэй хааны авга.", enx: "Temüge Otchigin, Chinggis Khaan's youngest brother and Ögedei's uncle." },
 };
 
 window.NT_BOOK = [
@@ -306,28 +331,261 @@ window.NT_BOOK = [
     },
   },
   {
-    id: "tug",
-    title: { mn: "Есөн хөлт цагаан туг", en: "The Nine White Banners" },
-    sub: { mn: "Их Монгол Улс байгуулагдсан нь, ном хэрхэн бичигдсэн бэ", en: "The Great Mongol State is founded, and how the book was written" },
-    ref: "§123, §202–206, §282",
+    id: "anda",
+    title: { mn: "Анд ба өрсөлдөгч", en: "Sworn Brother and Rival" },
+    sub: { mn: "Тэмүжин, Жамуха хоёр хэрхэн салсан бэ", en: "How Temüjin and Jamuqa parted ways" },
+    ref: "§116–130",
     pages: [
       {
-        sec: { mn: "§123", en: "§123" },
+        img: "anda-1", sec: { mn: "§116–117", en: "§116–117" },
+        mn: "Мэргидийг ялсны дараа Тэмүжин, [[Жамуха]] хоёр Хорхонаг жубурт гурав дахь удаагаа {{анд}} барьжээ. Тэд бие биедээ алтан бүс бүслүүлж, морь солилцоод, өтгөн навчит модны дор найрлаж, “Хоёул нэг биеийн амь мэт, бие биеэ хэзээ ч орхихгүй” гэж тангараглав.",
+        en: "After defeating the Merkits, Temüjin and [[Жамуха|Jamuqa]] swore to be {{анд|sworn brothers}} for the third time at Khorkhonag Jubur. They fastened golden belts on each other, swapped horses, feasted beneath a leafy tree and promised, “Like one life in one body, we will never abandon each other.”",
+      },
+      {
+        img: "anda-2", sec: { mn: "§118", en: "§118" },
+        mn: "Жил хагас хамт нутагласны дараа нэгэн өдөр нүүж явахдаа Жамуха: “Уулын дэргэд буувал адуучдад майхан олдоно, голын дэргэд буувал хонь хурганыхан хоол олно” гэж оньсого мэт үг хэлэв. Тэмүжин ойлгосонгүй. Харин [[Бөртэ]] “Жамуха биднээс уйдсан бололтой. Зогсолгүй, шөнөжин нүүе” гэж зөвлөжээ. Ингэж хоёр анд салжээ.",
+        en: "After living side by side for a year and a half, Jamuqa said one day as they moved camp: “If we camp by the mountain, our horse herders will have tents; if we camp by the river, our shepherds will have food.” Temüjin did not understand. [[Бөртэ|Börte]] said, “Jamuqa seems to have grown tired of us. Let us not stop, but move on through the night.” And so the two sworn brothers parted.",
+      },
+      {
+        img: "tug-1", sec: { mn: "§122–123", en: "§122–123" },
         mn: "Тэмүжиний эр зориг, шударга занг хүмүүс хүндэтгэх болж, олон айл түүний зүг нүүж ирэв. Хамаатан ноёд нь түүнийг хаан болгохоор шийдэж, “Чингис” хэмээх цол өргөжээ. Гэвч тал нутаг бүхэлдээ нэгдэхэд олон жилийн хүнд тэмцэл шаардагдав.",
         en: "People came to respect Temüjin's courage and fairness, and many families moved to join him. His noble relatives decided to make him their khan and gave him the title “Chinggis”. But uniting the whole steppe still took many years of hard struggle.",
       },
       {
-        sec: { mn: "§202", en: "§202" },
+        img: "anda-3", sec: { mn: "§127–129", en: "§127–129" },
+        mn: "Нэгэн удаа Жамухын дүү Тайчар Чингисийн хүмүүсийн адууг хулгайлах гээд амь насаа алджээ. Үүнд уурласан Жамуха арван гурван {{хүрээ}} цэрэг аван довтлов. Далан балжуудад болсон тулалдаанд Чингис хаан ухарч, Онон голын Жэрэнэгийн хавцалд хоргодов.",
+        en: "Once Jamuqa's younger brother Taichar tried to steal horses from Chinggis's people and lost his life. Furious, Jamuqa attacked with thirteen {{хүрээ|küriyen}} of warriors. In the battle at Dalan Baljut, Chinggis Khaan drew back and took shelter in the Jerene gorge on the Onon river.",
+      },
+      {
+        img: "anda-4", sec: { mn: "§129–130", en: "§129–130" },
+        mn: "Тулалдаанд ялсан ч Жамуха олзлогдсон хүмүүст маш хэрцгий хандсан. Үүнийг харсан олон хүн түүнээс холдож, харин Чингис хаан руу нүүж иржээ. Ингэж Жамуха тулалдаанд ялсан ч хүмүүсийн итгэлийг алдаж, Чингис хаан ялагдсан ч илүү хүчтэй болсон юм.",
+        en: "Jamuqa won the battle, but he treated his prisoners with great cruelty. Seeing this, many people left him and moved over to Chinggis Khaan. Jamuqa had won the fight but lost people's trust, while Chinggis Khaan, though beaten, grew stronger.",
+      },
+      {
+        fact: true, img: "anda-f",
+        mn: "“Хүрээ” гэж юу вэ? Тал нутгийн нүүдэлчид олуулаа нүүхдээ гэр, тэргээ тойруулан цагираг хэлбэрээр буудаг байжээ. Үүнийг хүрээ гэдэг. “Хүрээ” гэдэг үг хожим хийд, хотын нэр болж, Улаанбаатар ч эрт цагт “Их Хүрээ” хэмээн нэрлэгдэж байжээ.",
+        en: "What is a küriyen? When many nomads moved together, they camped in a great ring, with gers and carts around the edge. This ring was called a khüree (küriyen). The word later came to mean a monastery or town, and Ulaanbaatar itself was once called Ikh Khüree, “the Great Camp”.",
+      },
+    ],
+    check: {
+      q: { mn: "Далан балжуудын тулалдааны дараа олон хүн яагаад Жамухаас холдсон бэ?", en: "Why did many people leave Jamuqa after the battle at Dalan Baljut?" },
+      a: [{ mn: "Тэр тулалдаанд ялагдсан тул", en: "Because he lost the battle" }, { mn: "Олзлогдогсдод хэрцгий хандсан тул", en: "Because he was cruel to his prisoners" }, { mn: "Тэр өөр нутаг руу нүүсэн тул", en: "Because he moved far away" }],
+      ok: 1,
+    },
+  },
+  {
+    id: "vanhan",
+    title: { mn: "Ван ханы урвалт", en: "Ong Khan Turns Away" },
+    sub: { mn: "Хоёр малчин хэрхэн Чингис хааныг аварсан бэ", en: "How two herders saved Chinggis Khaan" },
+    ref: "§150–187",
+    pages: [
+      {
+        img: "vanhan-1", sec: { mn: "§151, §164", en: "§151, §164" },
+        mn: "Хэрэйдийн [[Тоорил хан]] нутгаасаа хөөгдөж, өлсөж цангаж явахад Чингис хаан түүнийг угтан авч, хоол хүнс өгч, улсыг нь эргүүлэн босгоход тусалжээ. Хожим Тоорил хан Ван хан хэмээн алдаршиж, Чингис хааныг “хүү минь” гэж дуудах болов.",
+        en: "When [[Тоорил хан|To'oril Khan]] of the Kereit was driven from his land and wandered hungry and thirsty, Chinggis Khaan welcomed him, fed him and helped him rebuild his people. To'oril later became known as Ong Khan, and he began to call Chinggis Khaan “my son”.",
+      },
+      {
+        img: "vanhan-2", sec: { mn: "§165–168", en: "§165–168" },
+        mn: "Чингис хаан хүү Зүчидээ Ван ханы охиныг гуйхад Ван ханы хүү Сэнгүм татгалзаж, Чингис хаанд атаархах болов. Сэнгүм “Сүй тавих найранд урьж, ирэхэд нь баривчилъя” гэж далдуур хуйвалдажээ.",
+        en: "When Chinggis Khaan asked for Ong Khan's daughter as a bride for his son Jochi, Ong Khan's son Senggüm refused and grew jealous of Chinggis. In secret, Senggüm plotted: “Let us invite him to a betrothal feast and seize him when he comes.”",
+      },
+      {
+        img: "vanhan-3", sec: { mn: "§169–170", en: "§169–170" },
+        mn: "Хуйвалдааны тухай яриаг Бадай, Хишлиг хэмээх хоёр адуучин санамсаргүй сонсжээ. Тэд шөнөжин морио давхиулж, Чингис хааны өргөөнд хүрээд “Таныг барих гэж байна!” гэж мэдэгдэв. Чингис хаан цагтаа сэрэмжилж, аюулаас мултарчээ.",
+        en: "Two herders, Badai and Kishiliq, overheard the plot by chance. They galloped through the night to Chinggis Khaan's camp and warned him: “They are coming to seize you!” Warned in time, Chinggis Khaan escaped the danger.",
+      },
+      {
+        img: "vanhan-4", sec: { mn: "§170–173, §185", en: "§170–173, §185" },
+        mn: "Халахалжидын элсэнд хүнд тулалдаан болж, Чингис хааны хүү Өгөдэй хүзүүндээ сумаар шархаджээ. [[Борохул]] түүний шархнаас бөөгнөрсөн цусыг сорж, шөнөжин асарч аварсан. Хэсэг хугацааны дараа Чингис хаан Жэжээр өндөрт гэнэт довтолж, хэрэйдийг ялжээ.",
+        en: "A hard battle was fought on the sands of Khalakhaljid, and Chinggis Khaan's son Ögedei was wounded in the neck by an arrow. [[Борохул|Boroqul]] sucked the clotted blood from the wound and cared for him through the night, saving his life. Some time later Chinggis Khaan made a surprise attack at the Jejer heights and defeated the Kereit.",
+      },
+      {
+        fact: true, img: "vanhan-f",
+        mn: "Чингис хаан хоёр адуучин Бадай, Хишлигийг мартсангүй. Тэднийг {{дархан}} болгож, татвараас чөлөөлж, олон эрх ямба олгожээ. Энгийн малчид ч зоригтой, үнэнч байснаараа түүхэнд нэрээ үлдээсэн нь Нууц товчооны чухал санаануудын нэг.",
+        en: "Chinggis Khaan did not forget the two herders. He made Badai and Kishiliq {{дархан|darkhan}}: free from taxes and with many privileges. That ordinary herders earned a place in history through courage and loyalty is one of the Secret History's important lessons.",
+      },
+    ],
+    check: {
+      q: { mn: "Сэнгүмийн хуйвалдааныг Чингис хаанд хэн мэдэгдсэн бэ?", en: "Who warned Chinggis Khaan about Senggüm's plot?" },
+      a: [{ mn: "Ван хан өөрөө", en: "Ong Khan himself" }, { mn: "Жамуха", en: "Jamuqa" }, { mn: "Бадай, Хишлиг хоёр адуучин", en: "Two herders, Badai and Kishiliq" }],
+      ok: 2,
+    },
+  },
+  {
+    id: "naiman",
+    title: { mn: "Таван гал ба Жамухын төгсгөл", en: "Five Fires and Jamuqa's End" },
+    sub: { mn: "Найманы дайн, хоёр андын сүүлчийн уулзалт", en: "The war with the Naiman, and the sworn brothers' last meeting" },
+    ref: "§189–201",
+    pages: [
+      {
+        img: "naiman-1", sec: { mn: "§189–191", en: "§189–191" },
+        mn: "Тал нутгийн баруун хэсэгт Найман улсын Таян хан захирч байв. Тэр “Монголчуудыг дарж авъя” гэж бэлтгэж байгааг сонсоод Чингис хаан цэргээ арав, зуу, мянгаар хувааж, сайтар зохион байгуулжээ.",
+        en: "In the west of the steppe ruled Tayang Khan of the Naiman. Hearing that he was preparing to crush the Mongols, Chinggis Khaan carefully organised his army into units of ten, a hundred and a thousand.",
+      },
+      {
+        img: "naiman-2", sec: { mn: "§193", en: "§193" },
+        mn: "Чингис хааны цэрэг найманаас цөөн байв. Тэгэхэд шөнө бүр цэрэг бүр таван газар гал түлэхийг тушаажээ. Холоос харсан найманчууд “Монголчуудын гал тэнгэрийн одноос ч олон байна!” гэж айн сандарчээ.",
+        en: "Chinggis Khaan's army was smaller than the Naiman's. So he ordered every warrior to light five fires each night. Seeing them from afar, the Naiman took fright: “The Mongols' fires are more numerous than the stars in the sky!”",
+      },
+      {
+        img: "naiman-3", sec: { mn: "§195–196", en: "§195–196" },
+        mn: "Найманы талд байсан Жамуха Таян ханд Чингисийн жанждыг дүрслэн ярьжээ. Тэр [[Зэв]], [[Барлас Хубилай]], [[Зэлмэ]], [[Субээдэй]] дөрвийг “зэс духтай, цүүц хушуутай, шөвөг хэлтэй, төмөр зүрхтэй дөрвөн нохой” гэж нэрлэв. Үүнийг сонссон Таян хан улам айжээ. Найманчууд ялагдаж, Таян хан тулалдаанд амиа алдав.",
+        en: "Jamuqa, who was on the Naiman side, described Chinggis's commanders to Tayang Khan. He called [[Зэв|Jebe]], [[Барлас Хубилай|Qubilai]], [[Зэлмэ|Jelme]] and [[Субээдэй|Sübedei]] “four hounds with foreheads of bronze, snouts like chisels, tongues like awls and hearts of iron”. Tayang Khan grew even more afraid. The Naiman were defeated, and Tayang Khan fell in the battle.",
+      },
+      {
+        img: "naiman-4", sec: { mn: "§200–201", en: "§200–201" },
+        mn: "Хожим Жамухын таван нөхөр нь эзнээ хүлж, Чингис хаанд авчирчээ. Чингис хаан эзнээсээ урвасан тэр хүмүүсийг шийтгээд, Жамухад “Дахин нөхөр болъё” гэв. Жамуха “Би чамд зовлон л болно” гээд татгалзаж, өөрийгөө цус гаргалгүй ёсоор алуулж, өндөр газар оршуулахыг гуйжээ. Ингэж хоёр андын түүх гунигтай төгсөв.",
+        en: "Later Jamuqa's five companions tied up their own master and brought him to Chinggis Khaan. Chinggis punished the men who had betrayed their lord and said to Jamuqa, “Let us be companions again.” Jamuqa refused, saying he would only bring him trouble, and asked to be put to death without shedding his blood and buried on high ground. So the story of the two sworn brothers came to a sad end.",
+      },
+      {
+        fact: true, img: "naiman-f",
+        mn: "Чингис хаан эзэндээ урвасан хүмүүсийг дайсны хүн байсан ч шагнасангүй, харин шийтгэжээ. Тэр үнэнч байдлыг хамгийн дээд чанар гэж үздэг байв. Харин тулалдаанд түүний эсрэг зоригтой тэмцсэн дайснуудаа заримдаа өршөөж, өөрийн жанжин болгодог байсан. [[Зэв]] ч анх Чингис хааны дайсны талд байжээ.",
+        en: "Chinggis Khaan did not reward men who betrayed their own lord, even an enemy lord; he punished them. He valued loyalty above everything. Yet he sometimes spared enemies who had fought bravely against him and made them his commanders: [[Зэв|Jebe]] himself first fought on the enemy's side.",
+      },
+    ],
+    check: {
+      q: { mn: "Чингис хааны цэрэг шөнө бүр яагаад таван газар гал түлсэн бэ?", en: "Why did each of Chinggis Khaan's warriors light five fires every night?" },
+      a: [{ mn: "Дулаацахын тулд", en: "To keep warm" }, { mn: "Цэргээ олон мэт харагдуулахын тулд", en: "To make the army look bigger" }, { mn: "Хоол хийхийн тулд", en: "To cook food" }],
+      ok: 1,
+    },
+  },
+  {
+    id: "tug",
+    title: { mn: "Есөн хөлт цагаан туг", en: "The Nine White Banners" },
+    sub: { mn: "Их Монгол Улс байгуулагдсан нь", en: "The Great Mongol State is founded" },
+    ref: "§202–206, §219",
+    pages: [
+      {
+        img: "tug-2", sec: { mn: "§202", en: "§202" },
         mn: "1206 онд, барс жил, Онон мөрний эхэнд их {{хуралдай}} болов. Есөн хөлт цагаан тугаа мандуулж (нэг том, найман жижиг туг), Тэмүжинг Чингис хаан хэмээн {{өргөмжлөх|өргөмжлөв}}. Тал нутгийн олон аймаг нэг улс болж, Их Монгол Улс байгуулагджээ.",
         en: "In 1206, the Year of the Tiger, a great {{хуралдай|khuraldai}} gathered at the source of the Onon river. The Nine White Banners were raised, and Temüjin was {{өргөмжлөх|proclaimed}} Chinggis Khaan. The many tribes of the steppe became one state: the Great Mongol State.",
       },
       {
-        sec: { mn: "§202–206", en: "§202–206" },
+        img: "tug-3", sec: { mn: "§202–206", en: "§202–206" },
         mn: "Чингис хаан улсаа ерэн таван {{мянгат}}аар зохион байгуулав. Хүнд үед дэргэд нь байсан нөхдөө мартсангүй: Боорчи, Мухулай нарыг түмний ноён болгож, Сорхон шар зэрэг тусалсан хүмүүсээ шагнажээ.",
         en: "Chinggis Khaan organised his state into ninety-five {{мянгат|thousands}}. He did not forget the companions who had stood by him in hard times: he made Bo'orchu and Muqali commanders of ten thousand, and rewarded those who had helped him, such as Sorqan Shira.",
       },
       {
-        sec: { mn: "§282", en: "§282" },
+        img: "tug-5", sec: { mn: "§219", en: "§219" },
+        mn: "Чингис хаан [[Сорхон шар]]аас “Юу хүсэж байна?” гэж асуухад тэр “Мэргидийн Сэлэнгийн нутгийг чөлөөтэй нутаглах газар болгож өгөөч” гэжээ. Хаан хүслийг нь биелүүлж, үр хүүхдийг нь ч {{дархан}} болгов. Хүүхэд байхдаа түүний гэрт нуугдаж байсан тэр өдрийг Чингис хаан мартаагүй юм.",
+        en: "When Chinggis Khaan asked [[Сорхон шар|Sorqan Shira]], “What do you wish for?”, he replied, “Give me the Merkit land on the Selenge as free pasture.” The khan granted his wish and made his descendants {{дархан|darkhan}} as well. Chinggis Khaan had never forgotten the day he hid in Sorqan Shira's home as a boy.",
+      },
+      {
+        fact: true, img: "tug-g",
+        mn: "Есөн хөлт цагаан туг бол Монгол Улсын төрийн хамгийн эрхэм бэлгэдлийн нэг. Өнөөдөр Төрийн ордонд хадгалагддаг бөгөөд жил бүр Наадмын нээлтээр Төв талбайгаас наадмын цэнгэлдэх хүрээлэн рүү хүндэтгэлтэйгээр залдаг.",
+        en: "The Nine White Banners are one of the most honoured symbols of the Mongolian state. Today they are kept in the State Palace, and every year at the opening of Naadam they are carried with ceremony from the central square to the Naadam stadium.",
+      },
+    ],
+    check: {
+      q: { mn: "Тэмүжинг Чингис хаан хэмээн өргөмжилсөн их хуралдай хэдэн онд болсон бэ?", en: "In which year was Temüjin proclaimed Chinggis Khaan at the great assembly?" },
+      a: [{ mn: "1206 онд", en: "In 1206" }, { mn: "1162 онд", en: "In 1162" }, { mn: "1240 онд", en: "In 1240" }],
+      ok: 0,
+    },
+  },
+  {
+    id: "keshig",
+    title: { mn: "Хишигтэн ба Хөх дэвтэр", en: "The Guard and the Blue Book" },
+    sub: { mn: "Чингис хаан улсаа хэрхэн зохион байгуулсан бэ", en: "How Chinggis Khaan organised his state" },
+    ref: "§135, §203, §224–229",
+    pages: [
+      {
+        img: "keshig-1", sec: { mn: "§135, §203", en: "§135, §203" },
+        mn: "Нэгэн удаа татарын хүрээнээс олдсон бяцхан хүүг Өэлүн эх өргөж авч, өсгөжээ. Тэр бол [[Шигихутаг]] байв. Өсөж том болоод Шигихутаг улсын их шүүгч болж, шийдсэн хэрэг бүрээ “Хөх дэвтэр”-т бичиж үлдээдэг болов. Хөх дэвтэрт бичсэн шийдвэрийг хэн ч өөрчилж болохгүй байжээ.",
+        en: "Once a little boy was found in a Tatar camp, and Mother Hö'elün adopted and raised him. He was [[Шигихутаг|Shigi Khutugh]]. When he grew up he became the state's chief judge, and he wrote every judgement in the “Blue Book”. No one was allowed to change a decision written in the Blue Book.",
+      },
+      {
+        img: "keshig-2", sec: { mn: "§224–226", en: "§224–226" },
+        mn: "Чингис хаан өөрийгөө хамгаалах {{хишигтэн}}ийг арван мянга болгожээ. Тэдний дунд шөнийн манаа, хорчин буюу сумчид, өдрийн манаа гэж байв. Ноёдын хөвгүүд хишигт алба хааж, хаантай ойр байж, ирээдүйд удирдагч болохын тулд суралцдаг байжээ.",
+        en: "Chinggis Khaan enlarged his personal {{хишигтэн|guard}} to ten thousand men: night guards, quiver-bearers and day guards. The sons of commanders served in the guard, staying close to the khan and learning to become future leaders.",
+      },
+      {
+        img: "keshig-3", sec: { mn: "§227–229", en: "§227–229" },
+        mn: "Шөнийн манааны дүрэм их хатуу байв. Нар жаргасны дараа хааны өргөөний ойролцоо хэн ч ирж, явж болохгүй, хэн ч шөнийн манаачдаас дээгүүр сууж, тэдний тоог асууж болохгүй. Хэрэв ноёд ч дүрэм зөрчвөл манаачид тэднийг баривчилдаг байжээ.",
+        en: "The night guards' rules were very strict. After sunset no one could come or go near the khan's tent, no one could sit above the night guards or even ask how many there were. If even nobles broke the rules, the guards could arrest them.",
+      },
+      {
+        img: "keshig-4", sec: { mn: "§224, §229", en: "§224, §229" },
+        mn: "Чингис хаан дүрмийг хүн бүрт адил үйлчлэх ёстой гэж үздэг байв. Тиймээс манаачдад дүрэм зөрчсөн хэнийг ч баривчлах эрх олгожээ. Ингэж олон аймгаас бүрдсэн асар том улс нэгэн дүрэм, журмаар захирагдах болсон юм.",
+        en: "Chinggis Khaan believed the rules must apply to everyone alike. So he gave the guards the right to arrest anyone who broke the rules. In this way a huge state made of many tribes came to be governed by one set of rules.",
+      },
+      {
+        fact: true, img: "keshig-f",
+        mn: "Монголчууд хэрхэн бичиг хэрэглэх болсон бэ? Бусад түүхэн сурвалжид өгүүлснээр, 1204 онд найманы бичээч Тататунга уйгур үсгийг монгол хэлэнд хэрэглэх аргыг заажээ. Үүнээс уламжилсан монгол бичгийг бид өнөөдөр ч хэрэглэдэг. Нууц товчоо ч анх энэ бичгээр бичигдсэн юм.",
+        en: "How did the Mongols start writing? According to other historical sources, in 1204 a Naiman scribe named Tatatunga showed how to write Mongolian with the Uighur letters. The Mongol script that grew from it is still used today, and the Secret History itself was first written in it.",
+      },
+    ],
+    check: {
+      q: { mn: "Шигихутаг шүүхийн шийдвэрээ юунд бичдэг байсан бэ?", en: "Where did Shigi Khutugh write his judgements?" },
+      a: [{ mn: "Хөх дэвтэрт", en: "In the Blue Book" }, { mn: "Чулуун хөшөөнд", en: "On a stone stele" }, { mn: "Хадаг дээр", en: "On a silk scarf" }],
+      ok: 0,
+    },
+  },
+  {
+    id: "yesui",
+    title: { mn: "Есүй хатны асуулт", en: "Lady Yesüi's Question" },
+    sub: { mn: "Хэн дараагийн хаан болох вэ?", en: "Who will be the next khan?" },
+    ref: "§254–255",
+    pages: [
+      {
+        img: "yesui-1", sec: { mn: "§254", en: "§254" },
+        mn: "Сартаулын (Хорезмын) аян дайнд мордохын өмнө [[Есүй хатан]] Чингис хаанд хандан: “Аугаа их мод мэт бие тань унавал олон түмнээ хэнд даатгах вэ? Таны дөрвөн хүүгийн алинд нь төрөө өгөх вэ?” гэж асуужээ. Чингис хаан: “Энэ бол үнэн үг. Би үүнийг бодоогүй байжээ” гэж магтав.",
+        en: "Before setting out on the campaign against the Sarta'ul (Khwarazm), [[Есүй хатан|Lady Yesüi]] said to Chinggis Khaan: “If your body, like a great tree, should fall, to whom will you leave your people? To which of your four sons will you give the state?” Chinggis Khaan praised her: “These are true words. I had not thought of this.”",
+      },
+      {
+        img: "yesui-2", sec: { mn: "§254", en: "§254" },
+        mn: "Хаан ууган хүү [[Зүчи]]гээс санал асуухад [[Цагаадай]] түрүүлж, ахыгаа доромжилсон үг хэлжээ. Ах дүү хоёр бие биеийнхээ захаас зуурч, хэрэлдэв. Боорчи, Мухулай хоёр тэднийг салгажээ.",
+        en: "When the khan asked his eldest son [[Зүчи|Jochi]] to speak first, [[Цагаадай|Chagatai]] spoke up and insulted his elder brother. The two brothers seized each other by the collar and quarrelled. Bo'orchu and Muqali pulled them apart.",
+      },
+      {
+        img: "yesui-3", sec: { mn: "§254", en: "§254" },
+        mn: "Тэгэхэд Хөхөчөс хэмээх хүн Цагаадайд: “Та нарыг төрөхөөс өмнө тал нутаг үймээнтэй байлаа. Эх Бөртэ чинь хичнээн зовлон туулж, та нарыг өсгөсөн билээ. Түүний сэтгэлийг бүү шархлуул” гэж сургажээ. Цагаадай ичиж, ахтайгаа эвлэрэв.",
+        en: "Then a man named Kököchös said to Chagatai: “Before you were born the steppe was in turmoil. Think how much your mother Börte endured to raise you. Do not wound her heart.” Chagatai felt ashamed and made peace with his brother.",
+      },
+      {
+        img: "yesui-4", sec: { mn: "§254–255", en: "§254–255" },
+        mn: "Цагаадай “Өгөдэй дүү маань даруу, ухаалаг. Түүнийг хаан болгоё” гэхэд Зүчи ч зөвшөөрөв. Чингис хаан [[Өгөдэй хаан|Өгөдэй]]г залгамжлагчаар сонгожээ. Отгон хүү [[Тулуй]] “Би ахынхаа дэргэд байж, мартсан зүйлийг нь сануулж, нойрсвол сэрээж явъя” гэж амлав.",
+        en: "Chagatai said, “Our brother Ögedei is calm and wise. Let him be khan,” and Jochi agreed. Chinggis Khaan chose [[Өгөдэй хаан|Ögedei]] as his heir. The youngest son, [[Тулуй|Tolui]], promised: “I will stay by my elder brother's side, remind him of what he forgets and wake him when he sleeps.”",
+      },
+      {
+        fact: true, img: "yesui-f",
+        mn: "Нууц товчоонд Чингис хаан 1227 онд, гахай жил, тангуд улсын аян дайны үеэр тэнгэрт хальсан гэж товч өгүүлдэг. Түүнийг хаана оршуулсан нь өнөөг хүртэл нууц хэвээр бөгөөд олон эрдэмтэд хайсаар байна.",
+        en: "The Secret History tells briefly that Chinggis Khaan passed away in 1227, the Year of the Pig, during the campaign against the Tangut. Where he was buried is still a secret, and many scholars are searching for it to this day.",
+      },
+    ],
+    check: {
+      q: { mn: "Чингис хаан хэнийг залгамжлагчаараа сонгосон бэ?", en: "Whom did Chinggis Khaan choose as his heir?" },
+      a: [{ mn: "Зүчи", en: "Jochi" }, { mn: "Тулуй", en: "Tolui" }, { mn: "Өгөдэй", en: "Ögedei" }],
+      ok: 2,
+    },
+  },
+  {
+    id: "ogedei",
+    title: { mn: "Өгөдэй хааны дөрвөн сайн, дөрвөн буруу", en: "Ögedei's Four Good Deeds and Four Faults" },
+    sub: { mn: "Алдаагаа хүлээн зөвшөөрсөн хаан, ном хэрхэн бичигдсэн бэ", en: "A khan who admitted his mistakes, and how the book was written" },
+    ref: "§269–282",
+    pages: [
+      {
+        img: "ogedei-1", sec: { mn: "§269", en: "§269" },
+        mn: "Чингис хааныг нас барсны дараа Хэрлэн мөрний Хөдөө аралд их хуралдай болж, ах дүүс нь [[Өгөдэй хаан|Өгөдэй]]г хаан ширээнд залжээ. [[Цагаадай]], [[Тулуй]] нар эцгийнхээ гэрээслэлийг биелүүлж, дүүгээ дэмжив.",
+        en: "After Chinggis Khaan died, a great assembly met at Khödöö Aral on the Kherlen river, and the brothers raised [[Өгөдэй хаан|Ögedei]] to the throne. [[Цагаадай|Chagatai]] and [[Тулуй|Tolui]] honoured their father's wish and supported their brother.",
+      },
+      {
+        img: "ogedei-2", sec: { mn: "§279–280", en: "§279–280" },
+        mn: "Өгөдэй хаан улсаа тохижуулахаар олон ажил хийжээ. Элч нар морио сольж, хурдан явах {{өртөө}} байгуулж, усгүй говь, цөлд худаг гаргуулав. Ядуу хүмүүст зориулан зуун хонь тутмаас нэг хонь гаргуулдаг журам тогтоожээ.",
+        en: "Ögedei Khaan did much to build up the state. He set up {{өртөө|post stations}} where messengers could change horses and travel fast, and had wells dug in the waterless Gobi. He also ordered that one sheep out of every hundred be given to help the poor.",
+      },
+      {
+        img: "ogedei-3", sec: { mn: "§281", en: "§281" },
+        mn: "Нэгэн удаа Өгөдэй хаан өөрийнхөө үйлсийг дүгнэн, дөрвөн сайн зүйлээ тоочжээ: Хятадын Алтан улсыг эзэлсэн, өртөө байгуулсан, усгүй газар худаг гаргасан, хотуудад харуул манаа тавьж, ард түмнээ амар тайван болгосон.",
+        en: "Once Ögedei Khaan looked back on his deeds and named four good things he had done: he conquered the Jin state of China, set up the post stations, had wells dug in waterless places, and placed guards in the cities so that people could live in peace.",
+      },
+      {
+        img: "ogedei-4", sec: { mn: "§281", en: "§281" },
+        mn: "Харин тэр дөрвөн буруугаа ч нуусангүй: архинд хэт дурласан, авга [[Отчигин]]ыхоо харьяат хүмүүсийг дураараа авчруулсан, үнэнч Доголхуг хардаж хорлосон, ан амьтныг ах дүүсийнхээ нутаг руу гаргахгүйн тулд хашаа барьж шунахайрсан. Алдаагаа хүлээн зөвшөөрөх нь ч эр зориг юм.",
+        en: "But he did not hide his four faults either: he loved wine too much, he had people of his uncle [[Отчигин|Otchigin]]'s lands brought to him at will, he secretly harmed the loyal Doqolqu out of suspicion, and he greedily built walls so that wild animals could not cross into his brothers' lands. Admitting your mistakes takes courage too.",
+      },
+      {
+        img: "tug-4", sec: { mn: "§282", en: "§282" },
         mn: "Энэ номыг хэн бичсэн бэ? Номын төгсгөлд: “Хулгана жилийн долоон сард, Хэрлэн мөрний Хөдөө аралд их хуралдай хуралдаж байхад бичиж дуусгав” гэжээ. Харин зохиогчийн нэр бичигдээгүй. Тиймээс энэ нь өнөөг хүртэл нууц хэвээр байна.",
         en: "Who wrote this book? Its last lines say: “It was finished in the seventh month of the Year of the Rat, while the great assembly was gathered at Khödöö Aral on the Kherlen river.” But the author's name is not written anywhere, so it remains a secret to this day.",
       },
@@ -338,9 +596,68 @@ window.NT_BOOK = [
       },
     ],
     check: {
-      q: { mn: "Тэмүжинг Чингис хаан хэмээн өргөмжилсөн их хуралдай хэдэн онд болсон бэ?", en: "In which year was Temüjin proclaimed Chinggis Khaan at the great assembly?" },
-      a: [{ mn: "1206 онд", en: "In 1206" }, { mn: "1162 онд", en: "In 1162" }, { mn: "1240 онд", en: "In 1240" }],
+      q: { mn: "Өгөдэй хааны “сайн үйлс”-ийн нэг аль нь вэ?", en: "Which of these was one of Ögedei Khaan's good deeds?" },
+      a: [{ mn: "Говьд худаг гаргуулсан", en: "Having wells dug in the Gobi" }, { mn: "Ан амьтныг хашаагаар хорьсон", en: "Fencing in the wild animals" }, { mn: "Архинд дурласан", en: "Loving wine" }],
       ok: 0,
     },
   },
+];
+
+// Where each chapter happens (approximate: [lat, lon, Mongolian, English]) and two questions
+// for class discussion. Shown on the chapter's cover page and in the teacher's notes.
+window.NT_EXTRA = {
+  chono: { places: [[48.76, 108.66, "Бурхан Халдун", "Burkhan Khaldun"]],
+    talk: [["Алун гуагийн таван сумны сургаал өнөөдөр танай анги, гэр бүлд хаана хэрэг болох вэ?", "Where could Alan Gua's lesson of the five arrows help in your class or family today?"],
+           ["Эртний хүмүүс яагаад хүүхдээ хүчирхэг амьтдын нэрээр нэрлэдэг байсан гэж бодож байна?", "Why do you think ancient people named their children after strong animals?"]] },
+  nuj: { places: [[49.03, 111.62, "Дэлүүн болдог", "Delüün Boldog"], [47.6, 116.8, "Хонгирадын нутаг", "Khongirad lands"]],
+    talk: [["Тэмүжин нохойноос айдаг байжээ. Агуу хүмүүс ч айдаг зүйлтэй байдаг нь юуг харуулж байна вэ?", "Temüjin was afraid of dogs. What does it show that great people have fears too?"],
+           ["Дэй сэцэн Тэмүжиний юуг нь харж магтсан бэ? Хүнийг юугаар нь үнэлэх ёстой вэ?", "What did Dei Sechen see in Temüjin? What should we value in a person?"]] },
+  uelun: { places: [[49.0, 110.6, "Онон гол", "Onon river"]],
+    talk: [["Өэлүн эх хүнд үед гэр бүлээ хэрхэн авч үлдсэн бэ? Танай гэр бүлд ийм түүх бий юу?", "How did Hö'elün keep her family alive in hard times? Does your family have a story like this?"],
+           ["“Сүүдрээс өөр нөхөргүй” гэдэг үг юуг сануулж байна вэ?", "What does “no friends but our shadows” remind us of?"]] },
+  dongo: { places: [[49.2, 110.0, "Тайчуудын нутаг", "Tayichi'ud lands"]],
+    talk: [["Сорхон шар өөрт нь аюултай байсан ч яагаад Тэмүжинд тусалсан гэж бодож байна?", "Why do you think Sorqan Shira helped Temüjin, even though it was dangerous for him?"],
+           ["Хүнд үед тусалсан хүнээ мартахгүй байх нь яагаад чухал вэ?", "Why does it matter to remember those who helped us in hard times?"]] },
+  boorchu: { places: [[48.55, 108.8, "Хэрлэний эх", "Source of the Kherlen"]],
+    talk: [["Боорчи танихгүй хүнд юу ч хүсэлгүй тусалжээ. Чи ийм тусламж үзүүлж эсвэл авч байсан уу?", "Bo'orchu helped a stranger and asked for nothing. Have you ever given or received help like that?"],
+           ["Жинхэнэ нөхөрлөл хэрхэн эхэлдэг вэ?", "How does a true friendship begin?"]] },
+  borte: { places: [[48.76, 108.66, "Бурхан Халдун", "Burkhan Khaldun"], [50.25, 106.3, "Мэргидийн нутаг", "Merkit lands"], [47.9, 106.0, "Хэрэйдийн нутаг", "Kereit lands"]],
+    talk: [["Тэмүжин аврагдсаныхаа дараа яагаад Бурхан Халдунд талархсан бэ? Монголчууд байгалиа хэрхэн хүндэлдэг вэ?", "Why did Temüjin thank Burkhan Khaldun after he was saved? How do Mongols honour nature?"],
+           ["Тэмүжин Бөртэг аврахад хэн хэн тусалсан бэ? Ганцаараа хийж чадахгүй зүйлд хэрхэн тусламж хүсэх вэ?", "Who helped Temüjin rescue Börte? How do we ask for help with things we can't do alone?"]] },
+  anda: { places: [[48.9, 109.6, "Онон гол", "Onon river"]],
+    talk: [["Жамуха тулалдаанд ялсан ч яагаад хүмүүсийн итгэлийг алдсан бэ?", "Jamuqa won the battle, so why did he lose people's trust?"],
+           ["Хоёр найз заримдаа яагаад холддог вэ? Тэр үед юу хийх нь зөв бэ?", "Why do friends sometimes drift apart? What is the right thing to do then?"]] },
+  vanhan: { places: [[47.9, 106.0, "Хэрэйдийн нутаг", "Kereit lands"], [47.4, 117.3, "Халахалжидын элс", "Khalakhaljid sands"]],
+    talk: [["Энгийн хоёр адуучин түүхийг хэрхэн өөрчилсөн бэ?", "How did two ordinary herders change history?"],
+           ["Атаа жөтөө хүнийг юунд хүргэж болох вэ? Сэнгүмийн жишээгээр ярилц.", "Where can jealousy lead? Discuss Senggüm's example."]] },
+  naiman: { places: [[47.0, 92.5, "Найманы нутаг", "Naiman lands"]],
+    talk: [["Таван галын заль яагаад амжилттай болсон бэ? Ухаан хүчнээс илүү байсан жишээ ярь.", "Why did the trick of the five fires work? Share an example where wits beat strength."],
+           ["Чингис хаан эзнээсээ урвасан хүмүүсийг яагаад шагнаагүй бэ? Үнэнч байх гэж юу вэ?", "Why did Chinggis Khaan not reward men who betrayed their lord? What does loyalty mean?"]] },
+  tug: { places: [[48.85, 109.0, "Онон голын эх", "Source of the Onon"]],
+    talk: [["Чингис хаан хүнд үед тусалсан хүмүүсээ хэрхэн шагнасан бэ?", "How did Chinggis Khaan reward those who helped him in hard times?"],
+           ["Есөн хөлт цагаан туг өнөөдөр бидэнд юуг бэлгэддэг вэ?", "What do the Nine White Banners stand for today?"]] },
+  keshig: { places: [],
+    talk: [["Дүрэм бүх хүнд, тэр дундаа ноёдод ч адил үйлчлэх нь яагаад чухал вэ?", "Why does it matter that rules apply to everyone, even nobles?"],
+           ["Шигихутаг шийдвэрээ бичиж үлдээдэг байсан нь ямар ач холбогдолтой вэ?", "Why was it important that Shigi Khutugh wrote his judgements down?"]] },
+  yesui: { places: [],
+    talk: [["Есүй хатны асуулт яагаад зоригтой асуулт байсан бэ?", "Why was Lady Yesüi's question a brave one?"],
+           ["Ах дүү хоёр маргалдахад Хөхөчөс юу гэж хэлсэн бэ? Маргааныг хэрхэн эвлэрүүлэх вэ?", "What did Kököchös say when the brothers quarrelled? How can we settle a quarrel?"]] },
+  ogedei: { places: [[47.08, 109.15, "Хөдөө арал", "Khödöö Aral"], [47.2, 102.84, "Хархорум", "Karakorum"]],
+    talk: [["Өгөдэй хаан яагаад алдаагаа өөрөө хүлээн зөвшөөрсөн гэж бодож байна?", "Why do you think Ögedei Khaan admitted his own mistakes?"],
+           ["Өөрийнхөө дөрвөн сайн зүйл, нэг сайжруулах зүйлийг бичээд үз.", "Write down four good things about yourself and one thing you want to improve."]] },
+};
+
+// The family line of Chinggis Khaan, as the Secret History gives it (gaps of many generations
+// are marked). Each row is one generation; a name in NT_PEOPLE opens its note.
+window.NT_TREE = [
+  { row: [["Бөртэ чоно", "Гуа марал"]] },
+  { gap: true },
+  { row: [["Дува сохор"], ["Добун мэргэн", "Алун гуа"]] },
+  { row: [["Бодончар"]], note: { mn: "Алун гуагийн отгон хүү", en: "Alan Gua's youngest son" } },
+  { gap: true },
+  { row: [["Хабул хаан"]] },
+  { row: [["Бартан баатар"]] },
+  { row: [["Есүхэй", "Өэлүн"], ["Сочигэл"]] },
+  { row: [["Тэмүжин", "Бөртэ"], ["Хасар"], ["Хачиун"], ["Отчигин"], ["Тэмүлүн"], ["Бэгтэр"], ["Бэлгүтэй"]] },
+  { row: [["Зүчи"], ["Цагаадай"], ["Өгөдэй хаан"], ["Тулуй"]] },
 ];
