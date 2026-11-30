@@ -112,16 +112,19 @@ window.NT_BOOK = [
         img: "chono-2", sec: { mn: "§1", en: "§1" },
         mn: "Ном ийм үгээр эхэлдэг: дээд тэнгэрээс заяат төрсөн [[Бөртэ чоно]] байжээ. Түүний гэргий нь [[Гуа марал]]. Эдгээр нь хүмүүсийн нэр бөгөөд “бор саарал чоно”, “шаргал марал” гэсэн утгатай. Тэд {{Тэнгис}} хэмээх их усыг гэтэлж ирээд, Онон мөрний эх, {{Бурхан халдун}} ууланд нутаглажээ. Тэднээс [[Батцагаан]] хэмээх хүү төржээ.",
         en: "The book begins like this: there was [[Бөртэ чоно|Börte Chino]], born with his destiny from Heaven above, and his wife was [[Гуа марал|Gua Maral]]. These are the names of people, meaning “blue-grey wolf” and “fallow doe”. They crossed a great water called the {{Тэнгис|Tenggis}} and settled at the source of the Onon river, on the mountain {{Бурхан халдун|Burkhan Khaldun}}. Their son was named [[Батцагаан|Batachiqan]].",
+        more: { mn: "§1-ийн тайлбарт эрдэмтэд “Тэнгис” гэдэг нь Байгал нуур байж магадгүй гэж үздэг. Батцагаанаас хойш Тамача, Хоричар мэргэн гэх мэтээр олон үе залгамжилсныг Нууц товчоо нэг бүрчлэн тоочдог (§2–3).", en: "Scholars note that the “Tenggis” of §1 may have been Lake Baikal. After Batachiqan, the Secret History lists every generation by name: Tamacha, Qorichar Mergen and many more (§2–3)." },
       },
       {
         img: "chono-5", sec: { mn: "§3–8", en: "§3–8" },
         mn: "Тэдний үр удмаас [[Дува сохор]], [[Добун мэргэн]] хэмээх ах дүү хоёр төржээ. Дува сохор духан дундаа ганц нүдтэй, гурван {{нүүдэл}}ийн газрыг хардаг байжээ. Нэгэн өдөр ах дүү хоёр Бурхан халдун ууланд гарав. Дува сохор холоос нүүж яваа айлуудын дунд тэргэн дээр сууж яваа нэгэн үзэсгэлэнтэй бүсгүйг олж хараад: “Хэрэв нөхөргүй бол дүү Добун мэргэндээ гуйж өгье” гэжээ. Тэр бүсгүй бол Хори түмэдийн [[Хорилардай мэргэн]]ий охин [[Алун гуа]] байлаа.",
         en: "Among their descendants were two brothers, [[Дува сохор|Duwa Soqor]] and [[Добун мэргэн|Dobun Mergen]]. Duwa Soqor had a single eye in the middle of his forehead and could see as far as three {{нүүдэл|days' moves}} away. One day the brothers climbed Burkhan Khaldun. Far away, among a group of families on the move, Duwa Soqor saw a beautiful girl sitting on a cart. “If she is not married,” he said, “let us ask for her for my younger brother Dobun Mergen.” The girl was [[Алун гуа|Alan Gua]], daughter of [[Хорилардай мэргэн|Qorilartai Mergen]] of the Qori Tumad.",
+        more: { mn: "Алун гуагийн эцэг Хорилардай мэргэн Хори түмэдийн нутагт ан агнуурын газраас болж хэрүүл гарсан тул тэднээс салж, “Бурхан Халдуны нутаг ан гөрөөтэй, сайхан” гээд тийшээ нүүж явжээ (§8–9).", en: "Alan Gua's father, Qorilartai Mergen, had left the Qori Tumad after quarrels over hunting grounds, and was moving to Burkhan Khaldun because “its land is good and rich in game” (§8–9)." },
       },
       {
         img: "chono-3", sec: { mn: "§9–21", en: "§9–21" },
         mn: "Добун мэргэн, Алун гуа хоёр гэрлэж, хоёр хүүтэй болжээ. Добун мэргэнийг нас барсны дараа Алун гуа дахиад гурван хүү төрүүлэв. Таван хүү өсөж томрох үед том хоёр нь дүү нараа хардаж, хоорондоо шивнэлдэх болжээ. Нэгэн хавар Алун гуа хүүхдүүдээ дуудаж, эгнүүлэн суулгаад, тус бүрт нь нэг нэг сум өгч “Хугалаарай” гэв. Хүүхдүүд сумаа амархан хугалжээ.",
         en: "Dobun Mergen and Alan Gua married and had two sons. After Dobun Mergen died, Alan Gua had three more sons. As the five boys grew up, the two eldest grew suspicious of their younger brothers and whispered about them. One spring Alan Gua called her sons, sat them down in a row, gave each of them one arrow and said, “Break it.” Each boy snapped his arrow easily.",
+        more: { mn: "Хардсан хөвгүүддээ Алун гуа: “Шөнө бүр гэрийн тооноор гэрэлт шар хүн орж ирээд, гэрэл нь хэвлийд минь шингэдэг байв. Тэр сар нарны туяагаар шар нохой мэт гарч одно. Энэ гурван хүү тэнгэрийн хөвгүүд” гэж тайлбарлажээ (§21).", en: "To her suspicious sons Alan Gua explained: “Every night a radiant yellow man came in through the smoke-hole of the tent, and his light entered my womb. He left on a moonbeam or a ray of sun, like a yellow dog. These three are the sons of Heaven” (§21)." },
       },
       {
         img: "chono-4", sec: { mn: "§22", en: "§22" },
@@ -150,6 +153,7 @@ window.NT_BOOK = [
         sec: { mn: "§59", en: "§59" },
         mn: "Олон үеийн дараа [[Есүхэй]] баатар хэмээх эр байжээ. Нэгэн удаа тэрээр татарын [[Тэмүжин үгэ]] хэмээх ноёныг олзолж иржээ. Яг тэр үед гэргий [[Өэлүн]] нь Онон голын Дэлүүн болдог хэмээх газар хүү төрүүлэв. Нярай хүү баруун гартаа шагай шиг {{нөж}} атгаж төрсөн гэдэг. Эцэг нь хүүгээ [[Тэмүжин]] гэж нэрлэжээ.",
         en: "Many generations later there lived a warrior named [[Есүхэй|Yesügei]]. One day he came home with a captured Tatar chief called [[Тэмүжин үгэ|Temüjin Üge]]. At that very time his wife [[Өэлүн|Hö'elün]] gave birth to a son at Delüün Boldog on the Onon river. It is said the baby was born holding a {{нөж|blood clot}} the size of a knucklebone in his right hand. His father named him [[Тэмүжин|Temüjin]].",
+        more: { mn: "Есүхэй, Өэлүн хоёр Тэмүжин, Хасар, Хачиун, Тэмүгэ дөрвөн хүү, Тэмүлүн хэмээх нэг охинтой байв. Тэмүжинийг есөн настай байхад Тэмүлүн өлгийд байжээ. Есүхэйн нөгөө гэргий Сочигэлээс Бэгтэр, Бэлгүтэй хоёр төржээ (§60).", en: "Yesügei and Hö'elün had four sons, Temüjin, Qasar, Qachi'un and Temüge, and a daughter, Temülün, who was still in the cradle when Temüjin was nine. Yesügei's second wife, Sochigel, bore Begter and Belgütei (§60)." },
       },
       {
         sec: { mn: "§61–62", en: "§61–62" },
@@ -160,11 +164,13 @@ window.NT_BOOK = [
         sec: { mn: "§62–65", en: "§62–65" },
         mn: "Дэй сэцэн хэлэв: “Өнгөрсөн шөнө нар, сар хоёрыг атгасан цагаан {{шонхор}} гарт минь ирж суухыг зүүдэлсэн юм. Энэ сайн {{ёр}} байжээ.” Тэрээр Тэмүжинг “нүдэндээ галтай, нүүрэндээ гэрэлтэй хүү” гэж магтаад, гэртээ урив. Дэй сэцэний охин [[Бөртэ]] арван настай, мөн л нүдэндээ галтай, нүүрэндээ гэрэлтэй бүсгүй байжээ.",
         en: "Dei Sechen said, “Last night I dreamt that a white {{шонхор|gyrfalcon}} holding the sun and the moon came and landed on my hand. It was a good {{ёр|omen}}.” He praised Temüjin as “a boy with fire in his eyes and light in his face” and invited them home. His daughter [[Бөртэ|Börte]] was ten years old, and she too had fire in her eyes and light in her face.",
+        more: { mn: "Дэй сэцэн хонгирадын ёсыг ингэж бахархан ярьжээ: “Бид эрт цагаас төр булаалддаггүй. Сайхан охидоо хаадад хатан болгон өгч, тэднээр бамбай хийдэг” (§64).", en: "Dei Sechen proudly described the Khongirad way: “From old days we have not striven for dominion. We give our beautiful daughters to the khans as queens; they are our shield” (§64)." },
       },
       {
         sec: { mn: "§66", en: "§66" },
         mn: "Хоёр эцэг тохиролцож, Тэмүжинг {{хүргэн}} болгон Дэй сэцэнийд үлдээв. Тэр үеийн ёсоор хүргэн хөвгүүн сүйт бүсгүйнхээ гэрт хэсэг хугацаанд амьдардаг байжээ. Есүхэй буцахдаа “Миний хүү нохойноос айдаг юм, нохойгоор бүү айлгаарай” гэж захисан гэдэг. Агуу хаан болох хүн ч бага насандаа айдаг зүйлтэй байжээ.",
         en: "The two fathers agreed, and Temüjin stayed with Dei Sechen's family as his future {{хүргэн|son-in-law}}. By the custom of the time, a promised boy lived for a while in his bride's home. As he left, Yesügei said, “My son is afraid of dogs. Don't let the dogs frighten him.” Even a boy who would become a great khan had things he was afraid of.",
+        more: { mn: "Есүхэй сүйн барьцаанд хөтөлгөө морио Дэй сэцэнд үлдээж буцжээ. Дэй сэцэн “Олон гуйлгаж өгвөл хүндлэгдэнэ, амархан өгвөл басамжлагдана. Гэвч охин хүн төрсөн гэртээ хөгшрөх заяагүй” гэж хэлсэн байдаг (§66).", en: "Yesügei left his spare horse with Dei Sechen as a pledge. Dei Sechen had said, “If I gave her after much asking, you would respect me; if I gave her easily, you would despise me. But a girl's fate is not to grow old in the home where she was born” (§66)." },
       },
       {
         fact: true, img: "nuj-f",
@@ -188,11 +194,12 @@ window.NT_BOOK = [
         sec: { mn: "§67–69", en: "§67–69" },
         mn: "Хүүгээ үлдээгээд буцах замдаа Есүхэй баатар Шар хээр хэмээх газар найрлаж буй татаруудтай таарав. Тал нутгийн ёсоор замын хүнийг дайлдаг байв. Гэвч татарууд түүнийг таниад, хоолонд нь хор холижээ. Есүхэй гэртээ гурван хоног явж хүрээд хүнд өвдөв. Тэрээр [[Мөнлөг]]ийг дуудаж, Тэмүжинг яаралтай авчрахыг захиад нас баржээ.",
         en: "Riding home after leaving his son, Yesügei came upon some Tatars feasting at a place called the Yellow Steppe. By steppe custom, travellers were offered food. But the Tatars recognised him and mixed poison into his meal. After three days' ride Yesügei reached home, gravely ill. He called [[Мөнлөг|Mönglik]], asked him to bring Temüjin back quickly, and died.",
+        more: { mn: "Есүхэй цангасандаа найранд бууж, татаруудтай хамт идэж уужээ. Татарууд түүнийг таниад “Хиадын Есүхэй ирлээ” гэж, урьд нь өөрсдийг нь довтолсон өшөөгөө санажээ (§67).", en: "Yesügei stopped at the feast because he was thirsty. The Tatars recognised him, “Yesügei the Kiyan has come”, and remembered how he had once raided them (§67)." },
       },
       {
         sec: { mn: "§70–73", en: "§70–73" },
-        mn: "Есүхэйг нас барсны дараа тайчууд хэмээх хамаатнууд нь {{бэлэвсэн}} Өэлүнийг бага насны хүүхдүүдтэй нь орхиод нүүгээд явжээ. Өргөн тал дунд гэр бүл маань ганцаараа үлджээ.",
-        en: "After Yesügei died, his relatives, the Tayichi'ud, moved away and abandoned the {{бэлэвсэн|widowed}} Hö'elün and her young children. The family was left alone on the wide steppe.",
+        mn: "Есүхэйг нас барсны дараа тайчууд хэмээх хамаатнууд нь {{бэлэвсэн}} Өэлүнийг бага насны хүүхдүүдтэй нь орхиод Онон голыг уруудан нүүжээ. Тэднийг зогсоох гэсэн Чарха өвгөнийг ч жадаар шархдуулав. Өэлүн эх тугаа барин ганцаараа мордож, хүмүүсийн талыг нь эргүүлж авчирсан ч тэд удалгүй мөн л тайчуудыг дагаад явчихжээ.",
+        en: "After Yesügei died, his relatives, the Tayichi'ud, abandoned the {{бэлэвсэн|widowed}} Hö'elün and her young children and moved off down the Onon river. When old Charaqa tried to stop them, they wounded him with a spear. Hö'elün took up the standard and rode after them alone, bringing back half of the people, but before long they too left to follow the Tayichi'ud.",
       },
       {
         sec: { mn: "§74–75", en: "§74–75" },
@@ -201,8 +208,8 @@ window.NT_BOOK = [
       },
       {
         sec: { mn: "§76–78", en: "§76–78" },
-        mn: "Хүүхдүүд өсөхийн хэрээр маргаан ч гарав. Тэмүжин, [[Хасар]] хоёр барьсан загас, шувуугаа эцэг нэгт ах [[Бэгтэр]]тээ булаалгасандаа уурлаж, хэрээс хэтэрсэн хэрэг хийж, Бэгтэрийг амь насаа алдахад хүргэжээ. Өэлүн эх их уурлаж: “Сүүдрээс өөр нөхөргүй, сүүлнээс өөр ташуургүй байхад та нар яасан бэ!” гэж зэмлэв. Тэр үед тэдэнд найдах хүн гэж өөр хоорондоо л байсан юм.",
-        en: "As the children grew, quarrels began. When their half-brother [[Бэгтэр|Begter]] took the fish and the bird they had caught, Temüjin and [[Хасар|Qasar]] became so angry that they went too far, and Begter lost his life. Hö'elün was furious: “We have no friends but our shadows, no whips but our horses' tails. What have you done?” At that time the only people they could rely on were each other.",
+        mn: "Хүүхдүүд өсөхийн хэрээр маргаан ч гарав. Тэмүжин, [[Хасар]] хоёр барьсан загас, шувуугаа эцэг нэгт ах [[Бэгтэр]]тээ булаалгажээ. Өэлүн эх: “Сүүдрээс өөр нөхөргүй, сүүлнээс өөр ташуургүй байхад ах дүү хоорондоо яагаад ингэж байна вэ?” гэж зэмлэсэн ч хоёр хүү сонссонгүй, уурандаа хэрээс хэтэрч, Бэгтэрийг амь насаа алдахад хүргэжээ. Үүнийг мэдсэн эх нь тэднийг “Өөрийнхөө сүүдрийг дайрдаг шонхор шиг” гэх мэтээр хатуу зэмлэжээ.",
+        en: "As the children grew, quarrels began. Their half-brother [[Бэгтэр|Begter]] took the fish and the bird that Temüjin and [[Хасар|Qasar]] had caught. Hö'elün told them, “We have no friends but our shadows, no whips but our horses' tails. Why do you brothers treat each other this way?” But the two boys would not listen; in their anger they went too far, and Begter lost his life. When their mother learned of it, she rebuked them harshly, comparing them to “a gerfalcon that attacks its own shadow”.",
       },
       {
         fact: true, img: "uelun-f",
@@ -226,6 +233,7 @@ window.NT_BOOK = [
         sec: { mn: "§79–81", en: "§79–81" },
         mn: "Тэмүжин өсөж том болж байгааг тайчуудын ноён [[Таргудай хирилтуг]] ихэд болгоомжилжээ. Тэрээр Тэмүжинг баривчлаад хүзүүнд нь хүнд модон {{дөнгө}} углав. Тэмүжинг айл бүрт ээлжлэн хонуулж, хатуу хянадаг байв.",
         en: "[[Таргудай хирилтуг|Tarqutai Kiriltuq]], chief of the Tayichi'ud, grew wary as Temüjin grew up. He captured Temüjin and locked a heavy wooden {{дөнгө|cangue}} around his neck. Temüjin was made to spend each night in a different tent, under close watch.",
+        more: { mn: "Тайчуудыг ирэхэд гэр бүл нь өтгөн ойд хоргодож, Бэлгүтэй мод хугалж хашаа барив. Тэмүжин ойд ес хоног өлөн нуугдав. Гарах гэх бүрт эмээл нь мултарч, гэрийн чинээ цагаан хад унаж амыг хаахад “Тэнгэр сэрэмжлүүлж байна уу?” гэж эргэж буцжээ. Эцэст нь гарахад нь тайчууд барьжээ (§79–80).", en: "When the Tayichi'ud came, the family hid in a thick forest and Belgütei built a palisade of trees. Temüjin hid in the thicket for nine days without food. Each time he tried to leave, a sign stopped him: his saddle slipped off, then a white rock as big as a tent fell across the way. When he finally came out, the Tayichi'ud seized him (§79–80)." },
       },
       {
         sec: { mn: "§81", en: "§81" },
@@ -241,6 +249,7 @@ window.NT_BOOK = [
         sec: { mn: "§85–87", en: "§85–87" },
         mn: "Сорхон шарын хөвгүүд [[Чимбай]], [[Чилавун]] хоёр дөнгийг нь тайлж гал руу хийж шатаав. Тэд Тэмүжинг ноос ачсан тэргэнд нууж, охин [[Хадаан]] нь харж хандав. Хайгчид ирж ноосыг ухах гэхэд Сорхон шар “Ийм халуунд ноос дотор хүн тэсэх үү?” гэжээ. Хайгчид буцав. Сорхон шар Тэмүжинд морь, хүнс, нум, хоёр сум өгч гэрт нь буцаажээ.",
         en: "Sorqan Shira's sons, [[Чимбай|Chimbai]] and [[Чилавун|Chila'un]], took off the cangue and burned it in the fire. They hid Temüjin in a cart piled with wool, and their sister [[Хадаан|Qada'an]] looked after him. When the searchers came and started poking into the wool, Sorqan Shira said, “Who could bear to sit in wool in this heat?” The searchers left. Sorqan Shira gave Temüjin a horse, food, a bow and two arrows, and sent him home.",
+        more: { mn: "Сорхон шар Тэмүжинг амсар цагаан, шарга өнөн гүүнд мордуулж, хоёр эхийн сүүгээр бордсон хурга чанаж, айраг хийсэн хоёр хөхүүр өгчээ. Харин эмээл, цахиур өгсөнгүй (§87). Чимбай, Чилавун хоёр эцэгтээ “Бутанд хоргодсон бор шувууг бут авардаг” гэж хэлсэн нь алдартай (§85).", en: "Sorqan Shira set Temüjin on a tawny barren mare with a white mouth, cooked him a fat lamb and gave him leather buckets of mare's milk, but no saddle and no flint (§87). His sons had told him, “When a hawk drives a sparrow into a bush, the bush saves its life” (§85)." },
       },
       {
         fact: true, img: "dongo-f",
@@ -269,6 +278,7 @@ window.NT_BOOK = [
         sec: { mn: "§90", en: "§90" },
         mn: "Гурван хоног мөшгөсний эцэст Тэмүжин их адуун сүргийн дэргэд гүү сааж буй нэгэн залуутай таарав. Тэр бол [[Наху баян]]ы хүү Боорчи байлаа. Тэмүжин морьдоо асуухад Боорчи “Өнөө өглөө нар гарахаас өмнө найман шарга морь энүүгээр туугаад явсан” гэв.",
         en: "After three days on the trail, Temüjin met a young man milking mares beside a great herd of horses. It was Bo'orchu, the son of [[Наху баян|Naqu Bayan]]. When Temüjin asked about his horses, Bo'orchu said, “This morning, before sunrise, someone drove eight light bay horses past here.”",
+        more: { mn: "Боорчи Тэмүжинд хар нуруутай цагаан морь унуулж, өөрөө хурдан хонгор гүү унажээ. Тэд дахиад гурван хоног мөшгиж, дөрөв дэх өдрийн орой нар шингэх үеэр хулгайчдын хүрээнд хүрсэн байна (§90).", en: "Bo'orchu put Temüjin on a white horse with a black back and rode a fast dun mare himself. They tracked the horses for three more days and reached the thieves' camp at sunset on the fourth day (§90)." },
       },
       {
         sec: { mn: "§90–92", en: "§90–92" },
@@ -279,6 +289,7 @@ window.NT_BOOK = [
         sec: { mn: "§92–93", en: "§92–93" },
         mn: "Тэмүжин олзоос хуваан өгье гэхэд Боорчи татгалзав: “Чамайг зовж явахад нь туслах гэж ирсэн юм. Олз хүсээгүй.” Хүүгээ алга болсонд уйлж байсан Наху баян учрыг сонсоод “Та хоёр залуу хойшид бие биеэ бүү орхиорой” гэж захижээ.",
         en: "When Temüjin offered to share the horses with him, Bo'orchu refused: “I came because you were in trouble, not for a reward.” Naqu Bayan, who had been weeping because his son had disappeared, heard the whole story and told them, “From now on, you two young men must never abandon each other.”",
+        more: { mn: "Хожим Тэмүжин Бэлгүтэйг илгээн Боорчийг урихад тэр эцэгтээ ч хэлэлгүй, бөгтөр хонгор морио унаж, саарал нөмрөгөө ар тал руугаа хийн шууд иржээ (§95). 1206 онд Чингис хаан Боорчид “Чи надтай найман шарга морины хойноос хамт явсан билээ” гэж дурсан шагнасан (§205).", en: "Later, when Temüjin sent Belgütei to invite him, Bo'orchu came at once without even telling his father, on his chestnut horse with his grey cloak tucked behind him (§95). In 1206 Chinggis Khaan recalled the eight light-bay horses when he rewarded him (§205)." },
       },
       {
         fact: true, img: "boorchu-f",
@@ -300,23 +311,25 @@ window.NT_BOOK = [
     pages: [
       {
         sec: { mn: "§94–96", en: "§94–96" },
-        mn: "Тэмүжин өсөж том болоод Дэй сэцэнийд очиж Бөртэтэй гэрлэв. Бөртэгийн ээж [[Цотан]] хүргэндээ хар {{булга}}н {{дах}} бэлэглэжээ. Тэмүжин тэр дахыг эцгийнхээ {{анд}} болох хэрэйдийн [[Тоорил хан]]д аваачиж өгөв. Тоорил хан баярлаад “Тарсан улсыг чинь хурааж өгье” гэж амлав.",
-        en: "When Temüjin grew up, he went to Dei Sechen's camp and married Börte. Börte's mother, [[Цотан|Chotan]], gave her son-in-law a black {{булга|sable}} {{дах|fur coat}}. Temüjin took the coat to [[Тоорил хан|To'oril Khan]] of the Kereit, his father's {{анд|sworn brother}}. To'oril Khan was delighted and promised, “I will gather your scattered people back to you.”",
+        mn: "Тэмүжин өсөж том болоод Дэй сэцэнийд очиж Бөртэтэй гэрлэв. Бөртэгийн ээж [[Цотан]] охиноо хүргэж ирэхдээ хадам эх Өэлүнд хар {{булга}}н {{дах}} бэлэглэжээ. Тэмүжин тэр дахыг эцгийнхээ {{анд}} болох хэрэйдийн [[Тоорил хан]]д аваачиж өгөв. Тоорил хан баярлаад “Тарсан улсыг чинь хурааж өгье” гэж амлав.",
+        en: "When Temüjin grew up, he went to Dei Sechen's camp and married Börte. Börte's mother, [[Цотан|Chotan]], who brought her daughter to her new home, gave Temüjin's mother Hö'elün a black {{булга|sable}} {{дах|fur coat}}. Temüjin took the coat to [[Тоорил хан|To'oril Khan]] of the Kereit, his father's {{анд|sworn brother}}. To'oril Khan was delighted and promised, “I will gather your scattered people back to you.”",
+        more: { mn: "Энэ үед Бурхан Халдунаас Жарчиудай өвгөн хөөргөө үүрч ирээд, “Чамайг Дэлүүн болдогт төрөхөд булган өлгий өгч, энэ хүүгээ өгөх гэсэн юм” гээд хүү Зэлмээ Тэмүжинд өгчээ. Зэлмэ хожим “дөрвөн нохой” жанжны нэг болсон (§97).", en: "Around this time old Jarchi'udai came from Burkhan Khaldun with his smith's bellows on his back and gave his son Jelme to Temüjin: “When you were born at Delüün Boldog, I gave you sable swaddling clothes.” Jelme later became one of the “four hounds” (§97)." },
       },
       {
         sec: { mn: "§98–101", en: "§98–101" },
-        mn: "Нэгэн үүрээр [[Хуагчин]] эмгэн газар доргиж буйг сонсоод “Бос! Бос! Морьтой цэрэг ирж байна!” гэж сэрээв. Мэргидийн цэрэг довтолжээ. Тэмүжин, ах дүүс нь морь унаж зугтав. Харин Бөртэд унах морь үлдсэнгүй. Хуагчин түүнийг бүхээгтэй тэргэнд нуусан ч мэргидүүд олоод авч явжээ.",
-        en: "One dawn the old woman [[Хуагчин|Qo'aqchin]] heard the ground trembling and woke everyone: “Get up! Get up! Horsemen are coming!” The Merkits were attacking. Temüjin and his brothers escaped on horseback, but there was no horse left for Börte. Qo'aqchin hid her in a covered cart, but the Merkits found her and carried her away.",
+        mn: "Нэгэн үүрээр [[Хуагчин]] эмгэн “Ээж ээ, хурдан бос! Газар доргиж, морины төвөргөөн сонсогдож байна!” гэж Өэлүнийг сэрээв. Мэргидийн цэрэг довтолжээ. Тэд эрт цагт Есүхэй баатар Өэлүнийг мэргидийн Чилэдүгээс булааж авсны өшөөг авахаар иржээ. Тэмүжин, ах дүүс нь морь унаж зугтав. Харин Бөртэд унах морь үлдсэнгүй. Хуагчин түүнийг бүхээгтэй тэргэнд нуусан ч тэрэгний тэнхлэг хугарч, мэргидүүд олоод авч явжээ.",
+        en: "One dawn the old woman [[Хуагчин|Qo'aqchin]] woke Hö'elün: “Mother, get up quickly! The earth is shaking and I can hear hoofbeats!” The Merkits were attacking. They had come for revenge, because long before, Yesügei had taken Hö'elün from the Merkit Chiledü. Temüjin and his brothers escaped on horseback, but there was no horse left for Börte. Qo'aqchin hid her in a covered cart, but its axle broke and the Merkits found her and carried her away.",
       },
       {
         sec: { mn: "§102–103", en: "§102–103" },
         mn: "Тэмүжин {{Бурхан халдун}} ууланд нуугдаж аврагдав. Аюул өнгөрсний дараа тэрээр бүсээ хүзүүндээ зүүж, малгайгаа гартаа барин, наранд хандаж есөн удаа мөргөөд {{сачил}} өргөн ууландаа талархжээ. Монголчууд Бурхан халдуныг өнөөг хүртэл тахидаг.",
         en: "Temüjin hid on {{Бурхан халдун|Burkhan Khaldun}} and was saved. When the danger had passed, he hung his belt around his neck, held his hat in his hand, bowed nine times towards the sun and offered a {{сачил|libation}} to thank the mountain. Mongols still worship Burkhan Khaldun today.",
+        more: { mn: "Тэмүжин: “Бурхан Халдунд өглөө бүр тахиж, өдөр бүр залбирна. Үр удам минь ч үүнийг санаж явтугай” гэж тангараглажээ. Хуагчин эмгэний “сусар мэт сонор, үнэг мэт хурц” нүднээс болж аврагдсан гэж түүнийг магтсан байдаг (§103).", en: "Temüjin vowed: “Every morning I will make offerings to Burkhan Khaldun and every day I will pray to it; let the children of my children remember this.” He also praised old Qo'aqchin, whose sharp hearing and sight had saved him (§103)." },
       },
       {
         sec: { mn: "§104–110", en: "§104–110" },
-        mn: "Тоорил хан, [[Жамуха]] хоёр цэргээ авч ирж Тэмүжинд тусалжээ. Шөнийн довтолгооны үеэр мэргидүүд сандран зугтаж байхад Тэмүжин “Бөртэ! Бөртэ!” гэж дуудан явав. Дуугаар нь таньсан Бөртэ тэрэгнээс бууж гүйж ирээд морины нь {{цулбуур}}аас барив. Сарны гэрэлд тэд бие биеэ таньж тэврэлдэв.",
-        en: "To'oril Khan and [[Жамуха|Jamuqa]] brought their armies to help Temüjin. During the night attack, as the Merkits fled in panic, Temüjin rode among them calling, “Börte! Börte!” Börte knew his voice. She jumped down from a cart, ran to him and caught hold of his horse's {{цулбуур|reins}}. In the moonlight they recognised each other and embraced.",
+        mn: "Тоорил хан, [[Жамуха]] хоёр цэргээ авч ирж Тэмүжинд тусалжээ. Шөнийн довтолгооны үеэр мэргидүүд сандран зугтаж байхад Тэмүжин “Бөртэ! Бөртэ!” гэж дуудан явав. Дуугаар нь таньсан Бөртэ тэрэгнээс бууж гүйж ирээд, Хуагчинтай хамт морины нь {{цулбуур}}аас барив. Сарны гэрэлд тэд бие биеэ таньж тэврэлдэв. Тэмүжин тэр шөнөдөө “Хайсан зүйлээ оллоо” гэж холбоотондоо мэдээ илгээжээ.",
+        en: "To'oril Khan and [[Жамуха|Jamuqa]] brought their armies to help Temüjin. During the night attack, as the Merkits fled in panic, Temüjin rode among them calling, “Börte! Börte!” Börte knew his voice. She jumped down from a cart, ran to him and, together with Qo'aqchin, caught hold of his horse's {{цулбуур|reins}}. In the moonlight they recognised each other and embraced. That same night Temüjin sent word to his allies: “I have found what I was looking for.”",
       },
       {
         fact: true, img: "borte-f",
@@ -350,16 +363,18 @@ window.NT_BOOK = [
         img: "tug-1", sec: { mn: "§122–123", en: "§122–123" },
         mn: "Тэмүжиний эр зориг, шударга занг хүмүүс хүндэтгэх болж, олон айл түүний зүг нүүж ирэв. Хамаатан ноёд нь түүнийг хаан болгохоор шийдэж, “Чингис” хэмээх цол өргөжээ. Гэвч тал нутаг бүхэлдээ нэгдэхэд олон жилийн хүнд тэмцэл шаардагдав.",
         en: "People came to respect Temüjin's courage and fairness, and many families moved to join him. His noble relatives decided to make him their khan and gave him the title “Chinggis”. But uniting the whole steppe still took many years of hard struggle.",
+        more: { mn: "Алтан, Хучар, Сачаа бэхи нар Тэмүжинд “Дайны цагт тушаалыг тань зөрчвөл эд хөрөнгө, гэргий хатдаас маань салгаж, хар толгойг маань газарт хаяарай” гэж тангараг өргөөд, түүнийг хаан өргөмжилжээ (§123).", en: "Altan, Quchar and Sacha Beki swore to Temüjin: “If in war we disobey your orders, take from us our goods and our wives and cast our black heads on the ground!” With this oath they made him khan (§123)." },
       },
       {
         img: "anda-3", sec: { mn: "§127–129", en: "§127–129" },
-        mn: "Нэгэн удаа Жамухын дүү Тайчар Чингисийн хүмүүсийн адууг хулгайлах гээд амь насаа алджээ. Үүнд уурласан Жамуха арван гурван {{хүрээ}} цэрэг аван довтлов. Далан балжуудад болсон тулалдаанд Чингис хаан ухарч, Онон голын Жэрэнэгийн хавцалд хоргодов.",
-        en: "Once Jamuqa's younger brother Taichar tried to steal horses from Chinggis's people and lost his life. Furious, Jamuqa attacked with thirteen {{хүрээ|küriyen}} of warriors. In the battle at Dalan Baljut, Chinggis Khaan drew back and took shelter in the Jerene gorge on the Onon river.",
+        mn: "Нэгэн удаа Жамухын төрөл дүү [[Тайчар]] Чингисийн хүн Жочи дармалагийн адууг хулгайлж, адууныхаа хойноос хөөсөн Жочи дармалад сумдуулж амиа алджээ. Үүнд уурласан Жамуха арван гурван аймгийн гурван түмэн цэрэг аван довтлов. Чингис хаан ч арван гурван {{хүрээ}}гээ гурван түмэн болгон угтав. Далан балжуудад болсон тулалдаанд Чингис хаан ухарч, Онон голын Жэрэнэгийн хавцалд хоргодов.",
+        en: "Once Jamuqa's younger kinsman [[Тайчар|Taichar]] stole the horses of Jochi Darmala, one of Chinggis's men, and was shot dead by Jochi Darmala as he chased his herd. Furious, Jamuqa attacked with thirteen tribes forming three tümen of warriors. Chinggis Khaan met him with his thirteen {{хүрээ|küriyen}}, also formed into three tümen. In the battle at Dalan Baljut, Chinggis Khaan drew back and took shelter in the Jerene gorge on the Onon river.",
       },
       {
         img: "anda-4", sec: { mn: "§129–130", en: "§129–130" },
         mn: "Тулалдаанд ялсан ч Жамуха олзлогдсон хүмүүст маш хэрцгий хандсан. Үүнийг харсан олон хүн түүнээс холдож, харин Чингис хаан руу нүүж иржээ. Ингэж Жамуха тулалдаанд ялсан ч хүмүүсийн итгэлийг алдаж, Чингис хаан ялагдсан ч илүү хүчтэй болсон юм.",
         en: "Jamuqa won the battle, but he treated his prisoners with great cruelty. Seeing this, many people left him and moved over to Chinggis Khaan. Jamuqa had won the fight but lost people's trust, while Chinggis Khaan, though beaten, grew stronger.",
+        more: { mn: "Жамухаас салж Чингис хаан руу нүүж ирсэн хүмүүсийн дунд Уруудын Журчидай, Мангудын Хуйлдар, мөн долоон хүүтэйгээ Мөнлөг эцэг байжээ (§130).", en: "Among those who left Jamuqa and joined Chinggis Khaan were Jürchedei of the Uru'ud, Quyildar of the Mangqut, and Father Mönglik with his seven sons (§130)." },
       },
       {
         fact: true, img: "anda-f",
@@ -383,21 +398,25 @@ window.NT_BOOK = [
         img: "vanhan-1", sec: { mn: "§151, §164", en: "§151, §164" },
         mn: "Хэрэйдийн [[Тоорил хан]] нутгаасаа хөөгдөж, өлсөж цангаж явахад Чингис хаан түүнийг угтан авч, хоол хүнс өгч, улсыг нь эргүүлэн босгоход тусалжээ. Хожим Тоорил хан Ван хан хэмээн алдаршиж, Чингис хааныг “хүү минь” гэж дуудах болов.",
         en: "When [[Тоорил хан|To'oril Khan]] of the Kereit was driven from his land and wandered hungry and thirsty, Chinggis Khaan welcomed him, fed him and helped him rebuild his people. To'oril later became known as Ong Khan, and he began to call Chinggis Khaan “my son”.",
+        more: { mn: "Ван хан замдаа таван ямаа сааж, ишгийг нь амлаж, тэмээнийхээ судсыг хатгаж цус ууж арайхийн амь зогоожээ. Чингис хаан түүнд зориулан хүмүүсээс алба гувчуур хурааж тэтгэсэн байна (§151).", en: "On his way Ong Khan survived by milking five goats, muzzling their kids, and drinking blood from his camel's vein. Chinggis Khaan raised supplies from his people to look after him (§151)." },
       },
       {
         img: "vanhan-2", sec: { mn: "§165–168", en: "§165–168" },
         mn: "Чингис хаан хүү Зүчидээ Ван ханы охиныг гуйхад Ван ханы хүү Сэнгүм татгалзаж, Чингис хаанд атаархах болов. Сэнгүм “Сүй тавих найранд урьж, ирэхэд нь баривчилъя” гэж далдуур хуйвалдажээ.",
         en: "When Chinggis Khaan asked for Ong Khan's daughter as a bride for his son Jochi, Ong Khan's son Senggüm refused and grew jealous of Chinggis. In secret, Senggüm plotted: “Let us invite him to a betrothal feast and seize him when he comes.”",
+        more: { mn: "Сүй тавих найранд аравхан хүнтэй явж байхад нь Мөнлөг эцэг: “Охиноо өгөхгүй гэж басамжилж байсан хүмүүс яагаад гэнэт урьж байна вэ? Болгоомжтой бай” гэж сэрэмжлүүлжээ (§168).", en: "On the way to the betrothal feast with only ten men, Chinggis Khaan stopped at Father Mönglik's tent. Mönglik warned him: “Why would those who scorned us now suddenly invite you? Be careful, son” (§168)." },
       },
       {
         img: "vanhan-3", sec: { mn: "§169–170", en: "§169–170" },
         mn: "Хуйвалдааны тухай яриаг Бадай, Хишлиг хэмээх хоёр адуучин санамсаргүй сонсжээ. Тэд шөнөжин морио давхиулж, Чингис хааны өргөөнд хүрээд “Таныг барих гэж байна!” гэж мэдэгдэв. Чингис хаан цагтаа сэрэмжилж, аюулаас мултарчээ.",
         en: "Two herders, Badai and Kishiliq, overheard the plot by chance. They galloped through the night to Chinggis Khaan's camp and warned him: “They are coming to seize you!” Warned in time, Chinggis Khaan escaped the danger.",
+        more: { mn: "Бадай, Хишлиг хоёр Алтаны төрөл Их Чэрэний адуучид байжээ. Их Чэрэн гэртээ “Маргааш Тэмүжинг барина” гэж ярихыг Бадай сүү авчрах үедээ сонссон байна (§169).", en: "Badai and Kishiliq were horse-herders of Yeke Cheren, a cousin of Altan. Badai overheard Yeke Cheren saying at home, “Tomorrow we will seize Temüjin”, when he came in with the milk (§169)." },
       },
       {
         img: "vanhan-4", sec: { mn: "§170–173, §185", en: "§170–173, §185" },
-        mn: "Халахалжидын элсэнд хүнд тулалдаан болж, Чингис хааны хүү Өгөдэй хүзүүндээ сумаар шархаджээ. [[Борохул]] түүний шархнаас бөөгнөрсөн цусыг сорж, шөнөжин асарч аварсан. Хэсэг хугацааны дараа Чингис хаан Жэжээр өндөрт гэнэт довтолж, хэрэйдийг ялжээ.",
-        en: "A hard battle was fought on the sands of Khalakhaljid, and Chinggis Khaan's son Ögedei was wounded in the neck by an arrow. [[Борохул|Boroqul]] sucked the clotted blood from the wound and cared for him through the night, saving his life. Some time later Chinggis Khaan made a surprise attack at the Jejer heights and defeated the Kereit.",
+        mn: "Халахалжидын элсэнд хүнд тулалдаан болж, Чингис хааны хүү Өгөдэй хүзүүний судсаараа сумаар шархаджээ. [[Борохул]] түүний шархнаас бөөгнөрсөн цусыг сорж, мориндоо хамт мордуулан авчирсан байна. Чингис хаан үүнийг хараад нулимс унагаж, шархыг нь түлж эмчлэв. Хэсэг хугацааны дараа Чингис хаан Жэжээр өндөрт гэнэт довтолж, гурван өдөр, гурван шөнө тулалдсаны эцэст хэрэйдийг ялжээ.",
+        en: "A hard battle was fought on the sands of Khalakhaljid, and Chinggis Khaan's son Ögedei was hit by an arrow in a vein of his neck. [[Борохул|Boroqul]] sucked the clotted blood from the wound and brought him back riding double on his horse. Seeing this, Chinggis Khaan wept, and had the wound cauterised. Some time later Chinggis Khaan made a surprise attack at the Jejer heights and, after three days and three nights of fighting, defeated the Kereit.",
+        more: { mn: "Хожим Ван хан зугтаж явахдаа цангаж ус уух гэтэл найманы харуул Хорь сүбэчид танигдахгүй алагджээ (§188).", en: "Later, as Ong Khan fled, he stopped to drink and was killed by a Naiman sentry, Qori Sübechi, who did not recognise him (§188)." },
       },
       {
         fact: true, img: "vanhan-f",
@@ -421,26 +440,28 @@ window.NT_BOOK = [
         img: "naiman-1", sec: { mn: "§189–191", en: "§189–191" },
         mn: "Тал нутгийн баруун хэсэгт Найман улсын Таян хан захирч байв. Тэр “Монголчуудыг дарж авъя” гэж бэлтгэж байгааг сонсоод Чингис хаан цэргээ арав, зуу, мянгаар хувааж, сайтар зохион байгуулжээ.",
         en: "In the west of the steppe ruled Tayang Khan of the Naiman. Hearing that he was preparing to crush the Mongols, Chinggis Khaan carefully organised his army into units of ten, a hundred and a thousand.",
+        more: { mn: "Энэ үед Чингис хаан цэргээ мянгат, зуут, аравтад хуваахын зэрэгцээ 80 шөнийн манаа, 70 өдрийн манаа сонгосон нь хожмын хишигтний үндэс болжээ (§191).", en: "At this time Chinggis Khaan also chose 80 night guards and 70 day guards, the beginning of his later imperial guard (§191)." },
       },
       {
         img: "naiman-2", sec: { mn: "§193", en: "§193" },
-        mn: "Чингис хааны цэрэг найманаас цөөн байв. Тэгэхэд шөнө бүр цэрэг бүр таван газар гал түлэхийг тушаажээ. Холоос харсан найманчууд “Монголчуудын гал тэнгэрийн одноос ч олон байна!” гэж айн сандарчээ.",
-        en: "Chinggis Khaan's army was smaller than the Naiman's. So he ordered every warrior to light five fires each night. Seeing them from afar, the Naiman took fright: “The Mongols' fires are more numerous than the stars in the sky!”",
+        mn: "Чингис хааны цэрэг найманаас цөөн бөгөөд морьд нь туранхай байв. Тэгэхэд Дөдэй чэрби “Цэрэг бүр таван газар гал түлж, дайсныг айлгая. Тэр хооронд морьд маань тэнхэрнэ” гэж зөвлөжээ. Чингис хаан зөвшөөрч, үүнийг цэрэгтээ тушаав. Холоос харсан найманы харуулууд “Монголчуудын гал тэнгэрийн одноос ч олон байна!” гэж мэдээлжээ.",
+        en: "Chinggis Khaan's army was smaller than the Naiman's, and its horses were lean. Then Dödei Cherbi advised: “Let every man light fires in five places to frighten the enemy, while our horses eat their fill.” Chinggis Khaan agreed and gave the order. Seeing the fires from afar, the Naiman scouts reported: “The Mongols' fires are more numerous than the stars!”",
       },
       {
         img: "naiman-3", sec: { mn: "§195–196", en: "§195–196" },
-        mn: "Найманы талд байсан Жамуха Таян ханд Чингисийн жанждыг дүрслэн ярьжээ. Тэр [[Зэв]], [[Барлас Хубилай]], [[Зэлмэ]], [[Субээдэй]] дөрвийг “зэс духтай, цүүц хушуутай, шөвөг хэлтэй, төмөр зүрхтэй дөрвөн нохой” гэж нэрлэв. Үүнийг сонссон Таян хан улам айжээ. Найманчууд ялагдаж, Таян хан тулалдаанд амиа алдав.",
-        en: "Jamuqa, who was on the Naiman side, described Chinggis's commanders to Tayang Khan. He called [[Зэв|Jebe]], [[Барлас Хубилай|Qubilai]], [[Зэлмэ|Jelme]] and [[Субээдэй|Sübedei]] “four hounds with foreheads of bronze, snouts like chisels, tongues like awls and hearts of iron”. Tayang Khan grew even more afraid. The Naiman were defeated, and Tayang Khan fell in the battle.",
+        mn: "Найманы талд байсан Жамуха Таян ханд Чингисийн жанждыг дүрслэн ярьжээ. Тэр [[Зэв]], [[Барлас Хубилай]], [[Зэлмэ]], [[Субээдэй]] дөрвийг “зэс духтай, цүүц хушуутай, шөвөг хэлтэй, төмөр зүрхтэй дөрвөн нохой” гэж нэрлэв. Айсан Таян хан ууланд гарч хоргодов. Харин Жамуха найманаас салж, “Таян хан миний үгнээс айгаад ууланд гарлаа. Анд минь, болгоомжтой бай” гэж Чингис хаанд мэдээ илгээжээ. Найманчууд Нахугийн хаданд ялагдаж, Таян хан амиа алдав.",
+        en: "Jamuqa, who was on the Naiman side, described Chinggis's commanders to Tayang Khan. He called [[Зэв|Jebe]], [[Барлас Хубилай|Qubilai]], [[Зэлмэ|Jelme]] and [[Субээдэй|Sübedei]] “four hounds with foreheads of bronze, snouts like chisels, tongues like awls and hearts of iron”. Frightened, Tayang Khan retreated up a mountain. Jamuqa then left the Naiman and sent word to Chinggis Khaan: “My words have frightened Tayang Khan into the mountains. Sworn brother, take care!” The Naiman were defeated at the Naqu cliffs, and Tayang Khan fell.",
       },
       {
         img: "naiman-4", sec: { mn: "§200–201", en: "§200–201" },
-        mn: "Хожим Жамухын таван нөхөр нь эзнээ хүлж, Чингис хаанд авчирчээ. Чингис хаан эзнээсээ урвасан тэр хүмүүсийг шийтгээд, Жамухад “Дахин нөхөр болъё” гэв. Жамуха “Би чамд зовлон л болно” гээд татгалзаж, өөрийгөө цус гаргалгүй ёсоор алуулж, өндөр газар оршуулахыг гуйжээ. Ингэж хоёр андын түүх гунигтай төгсөв.",
-        en: "Later Jamuqa's five companions tied up their own master and brought him to Chinggis Khaan. Chinggis punished the men who had betrayed their lord and said to Jamuqa, “Let us be companions again.” Jamuqa refused, saying he would only bring him trouble, and asked to be put to death without shedding his blood and buried on high ground. So the story of the two sworn brothers came to a sad end.",
+        mn: "Хожим Жамухын таван нөхөр нь эзнээ хүлж, Чингис хаанд авчирчээ. Чингис хаан эзнээсээ урвасан тэр хүмүүсийг шийтгээд, Жамухад “Одоо хоёулаа нийлсэн. Дахин нөхөр болъё” гэв. Жамуха “Нөхөр байх цагт нөхөр болсонгүй. Одоо би чиний захын бөөс, энгэрийн өргөс л болно” гээд татгалзаж, өөрийгөө цус гаргалгүй ёсоор алуулж, өндөр газар оршуулахыг гуйжээ. “Тэгвэл би үүрд чиний үр хүүхдийг ивээх болно” гэсэн юм.",
+        en: "Later Jamuqa's five companions tied up their own master and brought him to Chinggis Khaan. Chinggis punished the men who had betrayed their lord and said to Jamuqa, “Now we are together again. Let us be companions once more.” Jamuqa replied, “When it was time to be companions, I was not one. Now I would only be a louse in your collar and a thorn in your coat.” He asked to be put to death without shedding his blood and buried on high ground: “Then for ever I shall protect the children of your children.”",
       },
       {
         fact: true, img: "naiman-f",
         mn: "Чингис хаан эзэндээ урвасан хүмүүсийг дайсны хүн байсан ч шагнасангүй, харин шийтгэжээ. Тэр үнэнч байдлыг хамгийн дээд чанар гэж үздэг байв. Харин тулалдаанд түүний эсрэг зоригтой тэмцсэн дайснуудаа заримдаа өршөөж, өөрийн жанжин болгодог байсан. [[Зэв]] ч анх Чингис хааны дайсны талд байжээ.",
         en: "Chinggis Khaan did not reward men who betrayed their own lord, even an enemy lord; he punished them. He valued loyalty above everything. Yet he sometimes spared enemies who had fought bravely against him and made them his commanders: [[Зэв|Jebe]] himself first fought on the enemy's side.",
+        more: { mn: "Зэв анх тайчуудын талд байхдаа Хүйтэний тулалдаанд Чингис хааны амсар цагаан хээр морийг сумаар харваж унагасан. Олзлогдсон хойноо үүнийгээ нуулгүй хэлсэн тул Чингис хаан түүнийг магтан, “Зэв” хэмээн нэрлэж нөхрөө болгосон (§147).", en: "Jebe, while still with the Tayichi'ud, shot down Chinggis Khaan's horse at the battle of Köyiten. When captured, he openly admitted it, and Chinggis Khaan, admiring his honesty, named him Jebe and took him as a companion (§147)." },
       },
     ],
     check: {
@@ -457,8 +478,9 @@ window.NT_BOOK = [
     pages: [
       {
         img: "tug-2", sec: { mn: "§202", en: "§202" },
-        mn: "1206 онд, барс жил, Онон мөрний эхэнд их {{хуралдай}} болов. Есөн хөлт цагаан тугаа мандуулж (нэг том, найман жижиг туг), Тэмүжинг Чингис хаан хэмээн {{өргөмжлөх|өргөмжлөв}}. Тал нутгийн олон аймаг нэг улс болж, Их Монгол Улс байгуулагджээ.",
-        en: "In 1206, the Year of the Tiger, a great {{хуралдай|khuraldai}} gathered at the source of the Onon river. The Nine White Banners were raised, and Temüjin was {{өргөмжлөх|proclaimed}} Chinggis Khaan. The many tribes of the steppe became one state: the Great Mongol State.",
+        mn: "1206 онд, барс жил, Онон мөрний эхэнд их {{хуралдай}} болов. Есөн хөлт цагаан тугаа мандуулж, Тэмүжинг Чингис хаан хэмээн {{өргөмжлөх|өргөмжлөв}}. Мухулайд гүй ван цол олгож, Зэвийг найманы Гүчүлүгийг нэхэн мордуулжээ. Тал нутгийн олон аймаг нэг улс болж, Их Монгол Улс байгуулагдав.",
+        en: "In 1206, the Year of the Tiger, a great {{хуралдай|khuraldai}} gathered at the source of the Onon river. The white standard with nine tails was raised, and Temüjin was {{өргөмжлөх|proclaimed}} Chinggis Khaan. Muqali was given the title gui ong, and Jebe was sent to pursue Güchülüg of the Naiman. The many tribes of the steppe became one state: the Great Mongol State.",
+        more: { mn: "Хуралдай дээр Чингис хаан ерэн таван мянганы ноёныг нэр нэрээр нь томилсон бөгөөд жагсаалтын эхэнд Мөнлөг эцэг, Боорчи, Мухулай нар байжээ (§202).", en: "At the assembly Chinggis Khaan named ninety-five commanders of a thousand; the list begins with Father Mönglik, Bo'orchu and Muqali (§202)." },
       },
       {
         img: "tug-3", sec: { mn: "§202–206", en: "§202–206" },
@@ -469,11 +491,12 @@ window.NT_BOOK = [
         img: "tug-5", sec: { mn: "§219", en: "§219" },
         mn: "Чингис хаан [[Сорхон шар]]аас “Юу хүсэж байна?” гэж асуухад тэр “Мэргидийн Сэлэнгийн нутгийг чөлөөтэй нутаглах газар болгож өгөөч” гэжээ. Хаан хүслийг нь биелүүлж, үр хүүхдийг нь ч {{дархан}} болгов. Хүүхэд байхдаа түүний гэрт нуугдаж байсан тэр өдрийг Чингис хаан мартаагүй юм.",
         en: "When Chinggis Khaan asked [[Сорхон шар|Sorqan Shira]], “What do you wish for?”, he replied, “Give me the Merkit land on the Selenge as free pasture.” The khan granted his wish and made his descendants {{дархан|darkhan}} as well. Chinggis Khaan had never forgotten the day he hid in Sorqan Shira's home as a boy.",
+        more: { mn: "Чингис хаан Сорхон шарт “Есөн удаа алдвал ч ял хэлэхгүй” гэсэн эрх олгожээ. Мөн “Хүүхэд байхад минь тусалсныг чинь шөнө зүүдэндээ, өдөр сэтгэлдээ санаж явсан” гэжээ (§219).", en: "Chinggis Khaan granted Sorqan Shira that he would not be punished for up to nine offences, and told him: “I remembered your help in my dreams at night and in my heart by day” (§219)." },
       },
       {
         fact: true, img: "tug-g",
-        mn: "Есөн хөлт цагаан туг бол Монгол Улсын төрийн хамгийн эрхэм бэлгэдлийн нэг. Өнөөдөр Төрийн ордонд хадгалагддаг бөгөөд жил бүр Наадмын нээлтээр Төв талбайгаас наадмын цэнгэлдэх хүрээлэн рүү хүндэтгэлтэйгээр залдаг.",
-        en: "The Nine White Banners are one of the most honoured symbols of the Mongolian state. Today they are kept in the State Palace, and every year at the opening of Naadam they are carried with ceremony from the central square to the Naadam stadium.",
+        mn: "Нууц товчоонд 1206 онд “есөн хөлт цагаан туг” мандуулсан гэжээ. Өнөөгийн Есөн хөлт цагаан туг нь нэг том, найман жижиг тугаас бүрддэг бөгөөд Монгол Улсын төрийн хамгийн эрхэм бэлгэдлийн нэг юм. Төрийн ордонд хадгалагдаж, жил бүр Наадмын нээлтээр хүндэтгэлтэйгээр залагддаг.",
+        en: "The Secret History says that in 1206 “the white standard with nine tails” was raised. Today's Nine White Banners — one large banner and eight smaller ones — are one of the most honoured symbols of the Mongolian state. They are kept in the State Palace and carried with ceremony at the opening of Naadam every year.",
       },
     ],
     check: {
@@ -492,16 +515,19 @@ window.NT_BOOK = [
         img: "keshig-1", sec: { mn: "§135, §203", en: "§135, §203" },
         mn: "Нэгэн удаа татарын хүрээнээс олдсон бяцхан хүүг Өэлүн эх өргөж авч, өсгөжээ. Тэр бол [[Шигихутаг]] байв. Өсөж том болоод Шигихутаг улсын их шүүгч болж, шийдсэн хэрэг бүрээ “Хөх дэвтэр”-т бичиж үлдээдэг болов. Хөх дэвтэрт бичсэн шийдвэрийг хэн ч өөрчилж болохгүй байжээ.",
         en: "Once a little boy was found in a Tatar camp, and Mother Hö'elün adopted and raised him. He was [[Шигихутаг|Shigi Khutugh]]. When he grew up he became the state's chief judge, and he wrote every judgement in the “Blue Book”. No one was allowed to change a decision written in the Blue Book.",
+        more: { mn: "Хүүг олоход хамартаа алтан цагираг зүүж, булган доторлогоотой торгон цамц өмссөн байжээ. Өэлүн эх “Язгууртан хүний хүү бололтой” гээд өөрийн зургаа дахь хүүхэд болгон өсгөсөн (§135). Шигихутаг хожим “Би тан шиг их зүтгэсэн шүү дээ” гэж хаанаас шагнал нэхэж байсан нь хөгжилтэй (§203).", en: "When found, the boy wore a gold ring in his nose and a silk vest lined with sable. Hö'elün said, “He must be the son of a noble”, and raised him as her sixth child (§135). Later Shigi Khutugh boldly asked the khan for a reward, saying he had served as well as anyone (§203)." },
       },
       {
         img: "keshig-2", sec: { mn: "§224–226", en: "§224–226" },
         mn: "Чингис хаан өөрийгөө хамгаалах {{хишигтэн}}ийг арван мянга болгожээ. Тэдний дунд шөнийн манаа, хорчин буюу сумчид, өдрийн манаа гэж байв. Ноёдын хөвгүүд хишигт алба хааж, хаантай ойр байж, ирээдүйд удирдагч болохын тулд суралцдаг байжээ.",
         en: "Chinggis Khaan enlarged his personal {{хишигтэн|guard}} to ten thousand men: night guards, quiver-bearers and day guards. The sons of commanders served in the guard, staying close to the khan and learning to become future leaders.",
+        more: { mn: "Шөнийн манаа анх 80 хүн байсныг 800, дараа нь мянга болгож, хорчин 400-г мянга, өдрийн манааг найман мянга болгосноор нийт арван мянган хишигтэн болжээ (§225–226).", en: "The night guard grew from 80 men to 800 and then a thousand, the quiver-bearers from 400 to a thousand, and the day guards to eight thousand: ten thousand guards in all (§225–226)." },
       },
       {
-        img: "keshig-3", sec: { mn: "§227–229", en: "§227–229" },
+        img: "keshig-3", sec: { mn: "§229, §278", en: "§229, §278" },
         mn: "Шөнийн манааны дүрэм их хатуу байв. Нар жаргасны дараа хааны өргөөний ойролцоо хэн ч ирж, явж болохгүй, хэн ч шөнийн манаачдаас дээгүүр сууж, тэдний тоог асууж болохгүй. Хэрэв ноёд ч дүрэм зөрчвөл манаачид тэднийг баривчилдаг байжээ.",
         en: "The night guards' rules were very strict. After sunset no one could come or go near the khan's tent, no one could sit above the night guards or even ask how many there were. If even nobles broke the rules, the guards could arrest them.",
+        more: { mn: "Чингис хаан шөнийн манаагаа ингэж магтжээ: “Үүлтэй шөнө өргөөг минь тойрон хэвтэж, намайг амар тайван нойрсуулсан, цасан шуурга, бороо хүйтэнд ч амралгүй хамгаалсан итгэлт манаачид минь, та нар намайг энэ ширээнд хүргэлээ” (§230).", en: "Chinggis Khaan praised his night guards: “You lay around my tent on cloudy nights so that I could sleep in peace; in snowstorms, cold and rain you stood guard without rest. You brought me to this throne” (§230)." },
       },
       {
         img: "keshig-4", sec: { mn: "§224, §229", en: "§224, §229" },
@@ -530,26 +556,29 @@ window.NT_BOOK = [
         img: "yesui-1", sec: { mn: "§254", en: "§254" },
         mn: "Сартаулын (Хорезмын) аян дайнд мордохын өмнө [[Есүй хатан]] Чингис хаанд хандан: “Аугаа их мод мэт бие тань унавал олон түмнээ хэнд даатгах вэ? Таны дөрвөн хүүгийн алинд нь төрөө өгөх вэ?” гэж асуужээ. Чингис хаан: “Энэ бол үнэн үг. Би үүнийг бодоогүй байжээ” гэж магтав.",
         en: "Before setting out on the campaign against the Sarta'ul (Khwarazm), [[Есүй хатан|Lady Yesüi]] said to Chinggis Khaan: “If your body, like a great tree, should fall, to whom will you leave your people? To which of your four sons will you give the state?” Chinggis Khaan praised her: “These are true words. I had not thought of this.”",
+        more: { mn: "Сартаулын аян дайн нь Ухуна тэргүүтэй Чингис хааны зуун элчийг алсны өшөөг авах зорилготой байжээ (§254).", en: "The campaign against the Sarta'ul was to avenge the killing of Chinggis Khaan's hundred envoys, led by Uquna (§254)." },
       },
       {
         img: "yesui-2", sec: { mn: "§254", en: "§254" },
         mn: "Хаан ууган хүү [[Зүчи]]гээс санал асуухад [[Цагаадай]] түрүүлж, ахыгаа доромжилсон үг хэлжээ. Ах дүү хоёр бие биеийнхээ захаас зуурч, хэрэлдэв. Боорчи, Мухулай хоёр тэднийг салгажээ.",
         en: "When the khan asked his eldest son [[Зүчи|Jochi]] to speak first, [[Цагаадай|Chagatai]] spoke up and insulted his elder brother. The two brothers seized each other by the collar and quarrelled. Bo'orchu and Muqali pulled them apart.",
+        more: { mn: "Зүчи Цагаадайд: “Холын харвааг харваад чамд дийлдвэл эрхий хуруугаа тайрч хаяна. Барилдаад ялагдвал унасан газраасаа босохгүй” гэж хэлжээ (§254).", en: "Jochi said to Chagatai: “If you beat me at long-distance archery, I will cut off my thumb. If you beat me at wrestling, I will not rise from where I fall” (§254)." },
       },
       {
         img: "yesui-3", sec: { mn: "§254", en: "§254" },
-        mn: "Тэгэхэд Хөхөчөс хэмээх хүн Цагаадайд: “Та нарыг төрөхөөс өмнө тал нутаг үймээнтэй байлаа. Эх Бөртэ чинь хичнээн зовлон туулж, та нарыг өсгөсөн билээ. Түүний сэтгэлийг бүү шархлуул” гэж сургажээ. Цагаадай ичиж, ахтайгаа эвлэрэв.",
-        en: "Then a man named Kököchös said to Chagatai: “Before you were born the steppe was in turmoil. Think how much your mother Börte endured to raise you. Do not wound her heart.” Chagatai felt ashamed and made peace with his brother.",
+        mn: "Тэгэхэд Хөхөчөс хэмээх хүн Цагаадайд: “Та нарыг төрөхөөс өмнө тал нутаг үймээнтэй байлаа. Эх чинь өөрийн хүслээр биш, дайн дажны үед булаагдсан юм. Эх Бөртэ чинь эцэгтэй чинь хамт хичнээн зовлон туулж, та нарыг өсгөсөн билээ. Түүний сэтгэлийг бүү шархлуул” гэж сургажээ. Чингис хаан ч “Зүчи бол миний ууган хүү. Цаашид ингэж бүү ярь” гэж Цагаадайг зэмлэв.",
+        en: "Then a man named Kököchös said to Chagatai: “Before you were born the steppe was in turmoil. Your mother was carried off against her will, in a time of war. Think how much your mother Börte endured alongside your father to raise you. Do not wound her heart.” Chinggis Khaan also rebuked Chagatai: “Jochi is my eldest son. Do not speak like that again.”",
       },
       {
         img: "yesui-4", sec: { mn: "§254–255", en: "§254–255" },
-        mn: "Цагаадай “Өгөдэй дүү маань даруу, ухаалаг. Түүнийг хаан болгоё” гэхэд Зүчи ч зөвшөөрөв. Чингис хаан [[Өгөдэй хаан|Өгөдэй]]г залгамжлагчаар сонгожээ. Отгон хүү [[Тулуй]] “Би ахынхаа дэргэд байж, мартсан зүйлийг нь сануулж, нойрсвол сэрээж явъя” гэж амлав.",
-        en: "Chagatai said, “Our brother Ögedei is calm and wise. Let him be khan,” and Jochi agreed. Chinggis Khaan chose [[Өгөдэй хаан|Ögedei]] as his heir. The youngest son, [[Тулуй|Tolui]], promised: “I will stay by my elder brother's side, remind him of what he forgets and wake him when he sleeps.”",
+        mn: "Цагаадай инээмсэглээд “Өгөдэй дүү маань тогтуун, найдвартай. Түүнийг хаан болгоё” гэхэд Зүчи ч зөвшөөрөв. Чингис хаан [[Өгөдэй хаан|Өгөдэй]]г залгамжлагчаар сонгожээ. Отгон хүү [[Тулуй]] “Би ахынхаа дэргэд байж, мартсан зүйлийг нь сануулж, нойрсвол сэрээж явъя” гэж амлав.",
+        en: "Chagatai smiled and said, “Our brother Ögedei is steady and reliable. Let us agree on him,” and Jochi agreed. Chinggis Khaan chose [[Өгөдэй хаан|Ögedei]] as his heir. The youngest son, [[Тулуй|Tolui]], promised: “I will stay by my elder brother's side, remind him of what he forgets and wake him when he sleeps.”",
       },
       {
         fact: true, img: "yesui-f",
         mn: "Нууц товчоонд Чингис хаан 1227 онд, гахай жил, тангуд улсын аян дайны үеэр тэнгэрт хальсан гэж товч өгүүлдэг. Түүнийг хаана оршуулсан нь өнөөг хүртэл нууц хэвээр бөгөөд олон эрдэмтэд хайсаар байна.",
         en: "The Secret History tells briefly that Chinggis Khaan passed away in 1227, the Year of the Pig, during the campaign against the Tangut. Where he was buried is still a secret, and many scholars are searching for it to this day.",
+        more: { mn: "Тангудын аян дайны замд Чингис хаан Арбухад хулан агнаж явахдаа Зосот бор мориноосоо унаж, хүнд бэртсэн байна (§265).", en: "On the way to the Tangut campaign, while hunting wild asses at Arbuqa, Chinggis Khaan fell from his horse Josotu Boro and was badly hurt (§265)." },
       },
     ],
     check: {
@@ -566,13 +595,14 @@ window.NT_BOOK = [
     pages: [
       {
         img: "ogedei-1", sec: { mn: "§269", en: "§269" },
-        mn: "Чингис хааныг нас барсны дараа Хэрлэн мөрний Хөдөө аралд их хуралдай болж, ах дүүс нь [[Өгөдэй хаан|Өгөдэй]]г хаан ширээнд залжээ. [[Цагаадай]], [[Тулуй]] нар эцгийнхээ гэрээслэлийг биелүүлж, дүүгээ дэмжив.",
-        en: "After Chinggis Khaan died, a great assembly met at Khödöö Aral on the Kherlen river, and the brothers raised [[Өгөдэй хаан|Ögedei]] to the throne. [[Цагаадай|Chagatai]] and [[Тулуй|Tolui]] honoured their father's wish and supported their brother.",
+        mn: "Чингис хааныг нас барсны дараа хулгана жил (1228) Хэрлэн мөрний Хөдөө аралд их хуралдай болж, Чингис хааны гэрээслэлийн дагуу [[Өгөдэй хаан|Өгөдэй]]г хаан ширээнд залжээ. Ах [[Цагаадай]] нь дүүгээ өргөмжилж, [[Тулуй]] хамт эцгийнхээ арван мянган хишигтнийг Өгөдэйд хүлээлгэн өгөв.",
+        en: "After Chinggis Khaan died, in the Year of the Rat (1228) a great assembly met at Khödöö Aral on the Kherlen river and, as Chinggis Khaan had decreed, raised [[Өгөдэй хаан|Ögedei]] to the throne. His elder brother [[Цагаадай|Chagatai]] enthroned him, and together with [[Тулуй|Tolui]] handed over their father's ten thousand guards to Ögedei.",
       },
       {
         img: "ogedei-2", sec: { mn: "§279–280", en: "§279–280" },
         mn: "Өгөдэй хаан улсаа тохижуулахаар олон ажил хийжээ. Элч нар морио сольж, хурдан явах {{өртөө}} байгуулж, усгүй говь, цөлд худаг гаргуулав. Ядуу хүмүүст зориулан зуун хонь тутмаас нэг хонь гаргуулдаг журам тогтоожээ.",
         en: "Ögedei Khaan did much to build up the state. He set up {{өртөө|post stations}} where messengers could change horses and travel fast, and had wells dug in the waterless Gobi. He also ordered that one sheep out of every hundred be given to help the poor.",
+        more: { mn: "Хаанд жил бүр сүрэг тутмаас нэг шүдлэн ирэг шөлөнд нь өгөх журам ч тогтоожээ. Өртөө байгуулснаар элч нар ард түмнийг дайран явж зовоохоо больсон гэж Нууц товчоонд тэмдэглэсэн (§279–280).", en: "Each flock was also to give one two-year-old wether a year for the khan's soup. With the post stations, the Secret History notes, messengers no longer had to ride among the people and burden them (§279–280)." },
       },
       {
         img: "ogedei-3", sec: { mn: "§281", en: "§281" },
