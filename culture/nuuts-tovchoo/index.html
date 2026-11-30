@@ -150,6 +150,12 @@
   .rd__art+.fact{margin-top:16px}
   .fact{margin-top:4px;padding:20px;border-radius:14px;background:var(--paper);border:1px solid var(--faint)}
   .fact__h{display:flex;align-items:center;gap:8px;font-weight:800;font-size:15px;color:var(--red);margin-bottom:10px}
+  .more{margin-top:14px;border-left:3px solid var(--gold);padding:2px 0 2px 14px}
+  .more summary{cursor:pointer;font-size:13px;font-weight:700;color:var(--gold);list-style:none;display:flex;align-items:center;gap:6px}
+  .more summary::-webkit-details-marker{display:none}
+  .more summary::before{content:"+";display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;font-size:13px;line-height:1}
+  .more[open] summary::before{content:"−"}
+  .more p{margin:8px 0 0;font-size:15px;line-height:1.6;color:var(--ink)}
   .quiz__q{font-family:'PT Serif',Georgia,serif;font-size:22px;line-height:1.3;margin:6px 0 16px}
   .opts{display:grid;gap:10px}
   .opt{text-align:left;padding:14px 16px;border-radius:12px;border:1px solid var(--faint);background:var(--paper);font-size:16px;font-weight:600;cursor:pointer}
@@ -269,6 +275,7 @@
     .pr-pg img{width:100%;max-height:105mm;object-fit:cover;border-radius:3mm}
     .pr-pg .pr-sec{font-family:'Onest',sans-serif;font-size:8.5pt;color:#8a6a1f;margin:2mm 0 1mm}
     .pr-pg p{font-size:12pt;line-height:1.5}
+    .pr-more{font-family:'Onest',sans-serif;font-size:9.5pt!important;color:#444;border-left:2px solid #c9a24a;padding-left:3mm}
     .pr-fact{border:1px solid #ccc;border-radius:3mm;padding:4mm}
     .pr-q{font-family:'Onest',sans-serif;font-size:10.5pt;border-top:1px solid #ccc;padding-top:3mm}
   }
@@ -360,7 +367,7 @@
 <div id="print"></div>
 
 <script src="/js/tu.js?v=13"></script>
-<script src="/js/nuuts-data.js?v=5"></script>
+<script src="/js/nuuts-data.js?v=6"></script>
 <script src="/js/nuuts-map.js?v=1"></script>
 <script>
 (function () {
@@ -385,7 +392,7 @@
       intro: "Найман зуун жилийн өмнө бичигдсэн монголчуудын хамгийн эртний түүхэн ном. Тэмүжин хэмээх хүү хэрхэн Чингис хаан болж, түүний үр хүүхэд улсаа хэрхэн удирдсан түүхийг энгийн үгээр, зурагтай хүүрнэв. Хүний нэр, тодруулсан үгэн дээр хулганаа аваачих эсвэл дарахад тайлбар нь гарна.",
       start: "Уншиж эхлэх", cont: "Үргэлжлүүлэх", again: "Дахин унших", of: "бүлэг",
       badgeH: "Нууц товчоо уншигч", badgeP: `Та ${N} бүлгийг бүгдийг нь уншиж, асуултад нь хариулжээ.`,
-      chapters: "Бүлгүүд", chNo: (n) => `${n}-р бүлэг`, done: "✓ Уншсан", src: "Нууц товчоо",
+      chapters: "Бүлгүүд", chNo: (n) => `${n}-р бүлэг`, done: "✓ Уншсан", src: "Нууц товчоо", more: "Эх зохиолд дэлгэрэнгүй",
       cover: "Бүлгийн нүүр", where: "Хаана болсон бэ?", startCh: "Уншиж эхлэх", whereNote: "Байршлыг ойролцоогоор тэмдэглэв.",
       treeH: "Чингис хааны ураг", treeHint: "Нэр дээр дарж эсвэл хулганаа аваачиж тухайн хүний тухай уншаарай. “…” нь олон үе алгассаныг заана.", gap: "… олон үе …",
       readIt: "Номоос унших →",
@@ -414,7 +421,7 @@
       intro: "The oldest Mongolian history book, written about eight hundred years ago, retold in plain words with pictures: how a boy called Temüjin became Chinggis Khaan, and how his sons went on to rule. Point at or tap a name or a highlighted word to see what it means.",
       start: "Start reading", cont: "Continue", again: "Read again", of: "chapters",
       badgeH: "Secret History reader", badgeP: `You read all ${N} chapters and answered their questions.`,
-      chapters: "Chapters", chNo: (n) => `Chapter ${n}`, done: "✓ Read", src: "Secret History",
+      chapters: "Chapters", chNo: (n) => `Chapter ${n}`, done: "✓ Read", src: "Secret History", more: "More from the original",
       cover: "Chapter cover", where: "Where did it happen?", startCh: "Start reading", whereNote: "Places are marked approximately.",
       treeH: "Chinggis Khaan's family line", treeHint: "Tap or point at a name to read about the person. “…” marks many generations skipped.", gap: "… many generations …",
       readIt: "Read in the book →",
@@ -568,6 +575,7 @@
     R.classList.remove("present");
     paintList();
   }
+  const moreH = (p) => p.more ? `<details class="more"><summary>${T("more")}</summary><p>${esc(tx(p.more))}</p></details>` : "";
   function paint() {
     const c = BOOK[ci], L = len(), isQ = pi === L, end = pi > L, ex = EXTRA[c.id] || {};
     $("rdNo").textContent = `${T("chNo", ci + 1)} · ${T("src")}, ${c.ref}`;
@@ -595,8 +603,8 @@
       const p = c.pages[pi];
       art = !!(p.img || !p.fact);
       h = p.fact
-        ? `${p.img ? `<div class="rd__art">${img(p.img)}</div>` : ""}<div class="fact"><div class="fact__h"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg>${T("fact")}</div><p class="rd__text">${words(tx(p))}</p></div>`
-        : `<div class="rd__art">${img(imgOf(c, pi))}</div><div><span class="rd__sec">${T("src")}, ${esc(tx(p.sec))}</span><p class="rd__text">${words(tx(p))}</p></div>`;
+        ? `${p.img ? `<div class="rd__art">${img(p.img)}</div>` : ""}<div class="fact"><div class="fact__h"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg>${T("fact")}</div><p class="rd__text">${words(tx(p))}</p>${moreH(p)}</div>`
+        : `<div class="rd__art">${img(imgOf(c, pi))}</div><div><span class="rd__sec">${T("src")}, ${esc(tx(p.sec))}</span><p class="rd__text">${words(tx(p))}</p>${moreH(p)}</div>`;
     }
     const pg = $("rdPage");
     pg.classList.toggle("has-art", art && !(c.pages[pi] || {}).fact);
@@ -729,7 +737,7 @@
   function buildPrint() {
     $("print").innerHTML = `<h1 style="font-size:28pt;margin-bottom:4mm">${esc(T("title"))}</h1><p style="font-family:Onest,sans-serif;font-size:10pt;margin-bottom:10mm">GRIT Culture · grit.mn/culture/nuuts-tovchoo</p>` +
       BOOK.map((c, i) => `<section class="pr-ch"><h2>${i + 1}. ${esc(tx(c.title))}</h2><p class="pr-sub">${esc(tx(c.sub))} · ${T("src")}, ${esc(c.ref)}</p>` +
-        c.pages.map((p, j) => `<div class="pr-pg${p.fact ? " pr-fact" : ""}">${p.img || !p.fact ? `<img src="${imgSrc(p.img || imgOf(c, j))}" alt="">` : ""}<p class="pr-sec">${p.fact ? T("fact") : `${T("src")}, ${esc(tx(p.sec))}`}</p><p>${esc(plain(tx(p)))}</p></div>`).join("") +
+        c.pages.map((p, j) => `<div class="pr-pg${p.fact ? " pr-fact" : ""}">${p.img || !p.fact ? `<img src="${imgSrc(p.img || imgOf(c, j))}" alt="">` : ""}<p class="pr-sec">${p.fact ? T("fact") : `${T("src")}, ${esc(tx(p.sec))}`}</p><p>${esc(plain(tx(p)))}</p>${p.more ? `<p class="pr-more">${esc(tx(p.more))}</p>` : ""}</div>`).join("") +
         `<div class="pr-q"><b>${T("quiz")}:</b> ${esc(tx(c.check.q))}<br>${c.check.a.map((a) => "☐ " + esc(tx(a))).join(" &nbsp; ")}${EXTRA[c.id] && EXTRA[c.id].talk ? `<br><br><b>${T("talk")}:</b><br>${EXTRA[c.id].talk.map((q, k) => `${k + 1}. ${esc(pick(q))}`).join("<br>")}` : ""}</div></section>`).join("");
   }
   async function printBook() {
